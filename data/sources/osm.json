@@ -8506,15 +8506,6 @@
   }
  },
  {
-  "id": "node/13251471101",
-  "lat": 48.818572,
-  "lon": 7.785822,
-  "name": "Viva Services",
-  "tags": {
-   "office": "company"
-  }
- },
- {
   "id": "node/13266389814",
   "lat": 49.112847,
   "lon": 8.247932,
@@ -11145,6 +11136,223 @@
   }
  },
  {
+  "id": "node/14362364320",
+  "lat": 49.381144,
+  "lon": 8.582958,
+  "name": "asko-assekuranzmakler GmbH",
+  "tags": {
+   "office": "company"
+  }
+ },
+ {
+  "id": "node/14362364321",
+  "lat": 49.381134,
+  "lon": 8.582972,
+  "name": "Design Preisz",
+  "tags": {
+   "office": "company"
+  }
+ },
+ {
+  "id": "node/14362364322",
+  "lat": 49.381123,
+  "lon": 8.582989,
+  "name": "Hilfsmittel-Held.de",
+  "tags": {
+   "office": "company"
+  }
+ },
+ {
+  "id": "node/14362364324",
+  "lat": 49.381126,
+  "lon": 8.582926,
+  "name": "pit Plan",
+  "tags": {
+   "office": "company"
+  }
+ },
+ {
+  "id": "node/14362364325",
+  "lat": 49.381113,
+  "lon": 8.582946,
+  "name": "synergy diagnostics",
+  "tags": {
+   "office": "company"
+  }
+ },
+ {
+  "id": "node/14362364326",
+  "lat": 49.381098,
+  "lon": 8.582968,
+  "name": "Oststadt Vital Forum",
+  "tags": {
+   "office": "company"
+  }
+ },
+ {
+  "id": "node/14367971544",
+  "lat": 48.975036,
+  "lon": 8.449737,
+  "name": "R. Neurohr Kompressoren",
+  "tags": {
+   "office": "company",
+   "website": "https://www.neurohr-kompressoren.de/"
+  }
+ },
+ {
+  "id": "node/14374788122",
+  "lat": 49.361242,
+  "lon": 8.531993,
+  "name": "Vogel Energieberatung",
+  "tags": {
+   "office": "engineer"
+  }
+ },
+ {
+  "id": "node/14374956225",
+  "lat": 49.377555,
+  "lon": 8.585942,
+  "name": "TK Group GmbH Logistik & Fulfillment",
+  "tags": {
+   "addr:city": "Schwetzingen",
+   "addr:housenumber": "34-36",
+   "addr:postcode": "68723",
+   "addr:street": "Scheffelstraße",
+   "office": "company"
+  }
+ },
+ {
+  "id": "node/14374956226",
+  "lat": 49.377441,
+  "lon": 8.586072,
+  "name": "rent4event GmbH",
+  "tags": {
+   "office": "company"
+  }
+ },
+ {
+  "id": "node/14374956227",
+  "lat": 49.377848,
+  "lon": 8.586514,
+  "name": "Quad Com IT Solutions",
+  "tags": {
+   "office": "it"
+  }
+ },
+ {
+  "id": "node/14374956228",
+  "lat": 49.37791,
+  "lon": 8.586531,
+  "name": "Atelier Di Tommaso",
+  "tags": {
+   "office": "it"
+  }
+ },
+ {
+  "id": "node/14374956237",
+  "lat": 49.377936,
+  "lon": 8.587171,
+  "name": "MSH MailService Hemmerich GmbH",
+  "tags": {
+   "office": "company"
+  }
+ },
+ {
+  "id": "node/14374956239",
+  "lat": 49.377829,
+  "lon": 8.587286,
+  "name": "Herzig GmbH",
+  "tags": {
+   "office": "company"
+  }
+ },
+ {
+  "id": "node/14374956240",
+  "lat": 49.377685,
+  "lon": 8.587448,
+  "name": "K & Z GBR",
+  "tags": {
+   "office": "company"
+  }
+ },
+ {
+  "id": "node/14374956242",
+  "lat": 49.377757,
+  "lon": 8.587368,
+  "name": "Internationaler Bund IB",
+  "tags": {
+   "office": "company"
+  }
+ },
+ {
+  "id": "node/14374956244",
+  "lat": 49.37796,
+  "lon": 8.588143,
+  "name": "Lindab",
+  "tags": {
+   "office": "company"
+  }
+ },
+ {
+  "id": "node/14374956245",
+  "lat": 49.377931,
+  "lon": 8.588077,
+  "name": "ThermoFisher Scientific",
+  "tags": {
+   "office": "company"
+  }
+ },
+ {
+  "id": "node/14374956246",
+  "lat": 49.377906,
+  "lon": 8.588018,
+  "name": "KA-WE GmbH",
+  "tags": {
+   "office": "company"
+  }
+ },
+ {
+  "id": "node/14374956247",
+  "lat": 49.377878,
+  "lon": 8.587952,
+  "name": "Purnatura",
+  "tags": {
+   "office": "company"
+  }
+ },
+ {
+  "id": "node/14374956248",
+  "lat": 49.377865,
+  "lon": 8.587905,
+  "name": "Ping Karsten Worldwide Corporation",
+  "tags": {
+   "office": "company"
+  }
+ },
+ {
+  "id": "node/14374956249",
+  "lat": 49.377854,
+  "lon": 8.58786,
+  "name": "Astoria Design GmbH",
+  "tags": {
+   "office": "company"
+  }
+ },
+ {
+  "id": "node/14381126622",
+  "lat": 48.91437,
+  "lon": 8.508166,
+  "name": "iks",
+  "tags": {
+   "addr:city": "Karlsbad",
+   "addr:housenumber": "36",
+   "addr:postcode": "76307",
+   "addr:street": "Friedrich-Speidel-Straße",
+   "contact:website": "https://www.iks-aqua.com/",
+   "office": "company"
+  }
+ },
+ {
   "id": "node/1510129022",
   "lat": 48.998396,
   "lon": 8.439782,
@@ -12442,7 +12650,7 @@
   "id": "node/2508151965",
   "lat": 49.381174,
   "lon": 8.582909,
-  "name": "Bilfinger Engineering & Maintenance",
+  "name": "Bilfinger Engineering & Maintenance GmbH",
   "tags": {
    "addr:city": "Schwetzingen",
    "addr:housenumber": "55",
@@ -13586,8 +13794,8 @@
  },
  {
   "id": "node/3045284748",
-  "lat": 49.377901,
-  "lon": 8.586596,
+  "lat": 49.377982,
+  "lon": 8.586777,
   "name": "Delta Vision",
   "tags": {
    "office": "company",
@@ -14932,8 +15140,7 @@
   "name": "ITS-Westphal",
   "tags": {
    "office": "it",
-   "operator": "Thomas Westphal",
-   "website": "http://www.twestphal.de/itshop/"
+   "operator": "Thomas Westphal"
   }
  },
  {
@@ -22661,8 +22868,7 @@
    "addr:postcode": "69245",
    "addr:street": "Hauptstraße",
    "description": "firma transportowa, firma kurierska",
-   "office": "company",
-   "website": "http://www.hz-transporte.de"
+   "office": "company"
   }
  },
  {
@@ -26038,18 +26244,6 @@
   }
  },
  {
-  "id": "node/7542045884",
-  "lat": 48.997003,
-  "lon": 8.451806,
-  "name": "Zwischenlager",
-  "tags": {
-   "addr:housenumber": "40E",
-   "addr:street": "Killisfeldstraße",
-   "office": "company",
-   "website": "https://www.zwischenlager.net"
-  }
- },
- {
   "id": "node/7545103109",
   "lat": 48.818332,
   "lon": 7.960661,
@@ -26220,8 +26414,8 @@
  },
  {
   "id": "node/7701705439",
-  "lat": 49.37784,
-  "lon": 8.586457,
+  "lat": 49.377829,
+  "lon": 8.586472,
   "name": "Kabamba Aerospace GmbH",
   "tags": {
    "addr:city": "Schwetzingen",
@@ -31452,6 +31646,28 @@
   }
  },
  {
+  "id": "way/1577841000",
+  "lat": 48.996929,
+  "lon": 8.451801,
+  "name": "Zwischenlager",
+  "tags": {
+   "addr:housenumber": "40E",
+   "addr:street": "Killisfeldstraße",
+   "office": "company",
+   "website": "https://www.zwischenlager.net"
+  }
+ },
+ {
+  "id": "way/1578157867",
+  "lat": 48.719591,
+  "lon": 7.995809,
+  "name": "Sorotec",
+  "tags": {
+   "office": "company",
+   "website": "https://webseite.sorotec.de/"
+  }
+ },
+ {
   "id": "way/158183420",
   "lat": 48.94705,
   "lon": 8.411175,
@@ -34069,7 +34285,7 @@
  },
  {
   "id": "way/320110203",
-  "lat": 49.292422,
+  "lat": 49.292426,
   "lon": 8.47827,
   "name": "SHComputersysteme GmbH",
   "tags": {
@@ -34111,7 +34327,7 @@
  {
   "id": "way/320110243",
   "lat": 49.292318,
-  "lon": 8.479327,
+  "lon": 8.479302,
   "name": "Vital-Fleisch GmbH",
   "tags": {
    "addr:city": "Speyer",
@@ -34697,8 +34913,8 @@
  },
  {
   "id": "way/35412468",
-  "lat": 49.129742,
-  "lon": 8.572806,
+  "lat": 49.129686,
+  "lon": 8.572893,
   "name": "SEW Großgetriebewerk",
   "tags": {
    "man_made": "works",
@@ -34945,7 +35161,7 @@
  {
   "id": "way/376865305",
   "lat": 49.307225,
-  "lon": 8.498456,
+  "lon": 8.498605,
   "name": "Metalux",
   "tags": {
    "addr:city": "Altlußheim",
@@ -35741,7 +35957,7 @@
  {
   "id": "way/40761138",
   "lat": 48.959602,
-  "lon": 8.862488,
+  "lon": 8.862649,
   "name": "Fa. Mahle Behr GmbH&Co. Werk Mühlacker",
   "tags": {
    "man_made": "works",

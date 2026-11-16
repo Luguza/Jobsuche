@@ -1,25 +1,5 @@
 [
  {
-  "address": "69115 Heidelberg, Neckar",
-  "city": "Heidelberg, Neckar",
-  "distance_km": 48.6,
-  "first_seen": "2026-10-19",
-  "job_refs": [
-   "13635-2cbc247f_JB5273404-S"
-  ],
-  "key": "1komma5",
-  "lat": 49.4045988,
-  "loc_source": "ba",
-  "lon": 8.6809657,
-  "name": "1Komma5° GmbH",
-  "reason": "Sektor: Photovoltaik, Energie.",
-  "score": 4,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba"
-  ]
- },
- {
   "address": "Waldbauerstr. 4, 75305 Neuenbürg, Württemberg",
   "city": "Neuenbürg, Württemberg",
   "distance_km": 21.3,
@@ -76,7 +56,7 @@
   "description": "deutsches Bildungsunternehmen im Bereich KI-Weiterbildung (gegründet 2023)",
   "distance_km": 33.0,
   "first_seen": "2026-09-24",
-  "industry": "Ausbildung; künstliche Intelligenz",
+  "industry": "künstliche Intelligenz; Ausbildung",
   "key": "a-leecon",
   "lat": 49.293333,
   "loc_source": "wikidata_hq",
@@ -149,6 +129,26 @@
    "Firma"
   ],
   "website": "https://www.acs-e.com/"
+ },
+ {
+  "address": "67346 Speyer",
+  "city": "Speyer",
+  "distance_km": 35.8,
+  "first_seen": "2026-11-16",
+  "job_refs": [
+   "14087-PKIAXHV0MT3GBDT3-S"
+  ],
+  "key": "acs-services",
+  "lat": 49.327262,
+  "loc_source": "ba",
+  "lon": 8.44473,
+  "name": "ACS Services GmbH",
+  "reason": "Sektor: Photovoltaik.",
+  "score": 3,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
  },
  {
   "address": "Franz-John-Straße 12a, 77855 Achern",
@@ -578,6 +578,9 @@
  {
   "distance_km": 48.3,
   "first_seen": "2026-09-24",
+  "job_refs": [
+   "10001-1003990414-S"
+  ],
   "key": "aristech",
   "lat": 49.404605,
   "loc_source": "osm",
@@ -594,6 +597,7 @@
   "score": 2,
   "score_method": "stichwörter",
   "sources": [
+   "ba",
    "osm"
   ],
   "tags": [
@@ -902,26 +906,6 @@
   "website": "https://www.bruker.com/"
  },
  {
-  "address": "76534 Baden-Baden",
-  "city": "Baden-Baden",
-  "distance_km": 33.9,
-  "first_seen": "2026-10-19",
-  "job_refs": [
-   "13635-980f0996_JB5270645-S"
-  ],
-  "key": "cactus",
-  "lat": 48.7223167,
-  "loc_source": "ba",
-  "lon": 8.2374969,
-  "name": "Cactus GmbH",
-  "reason": "Methodik: KI.",
-  "score": 2,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba"
-  ]
- },
- {
   "address": "Karlstraße 52-54, 76133 Karlsruhe",
   "city": "Karlsruhe",
   "distance_km": 0.8,
@@ -1016,6 +1000,37 @@
   ]
  },
  {
+  "address": "Poststraße 3, 76137 Karlsruhe",
+  "city": "Karlsruhe",
+  "description": "Beschaffung Infrastruktur Region Südwest, Operativer Einkauf Region West/Süd",
+  "distance_km": 1.4,
+  "first_seen": "2026-11-16",
+  "job_refs": [
+   "12456-1643413-2-S"
+  ],
+  "key": "deutsche-bahn",
+  "lat": 48.994625,
+  "loc_source": "osm",
+  "lon": 8.402541,
+  "name": "Deutsche Bahn AG",
+  "reason": "Methodik: Data Engineer, Data.",
+  "refs": {
+   "osm": [
+    "node/10891947552",
+    "node/9789239365"
+   ]
+  },
+  "score": 3,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba",
+   "osm"
+  ],
+  "tags": [
+   "Firma"
+  ]
+ },
+ {
   "distance_km": 36.7,
   "first_seen": "2026-09-24",
   "key": "deutsche-energieoptimierung",
@@ -1074,7 +1089,8 @@
   "industry": "Forschung; Krankenhäuser und Rehabilitationskliniken",
   "job_refs": [
    "10001-1003933689-S",
-   "10001-1003966225-S"
+   "10001-1003966225-S",
+   "10001-1004003747-S"
   ],
   "key": "deutsches-krebsforschungszentrum",
   "lat": 49.41816,
@@ -1083,7 +1099,7 @@
   "meta_description": "Das Deutsche Krebsforschungszentrum (DKFZ) ist mit mehr als 3.000 Mitarbeiterinnen und Mitarbeitern die größte biomedizinische Forschungseinrichtung in Deutschland. Über 1000 Wissenschaftlerinnen und Wissenschaftler erforschen im DKFZ, wie Krebs entsteht, erfassen Krebsrisikofaktoren und suchen nach neuen Strategien, die verhindern, dass Menschen an Krebs erkranken. Sie entwickeln neue Methoden, m",
   "meta_title": "Startseite - Deutsches Krebsforschungszentrum",
   "name": "Deutsches Krebsforschungszentrum",
-  "reason": "Methodik: Data Scientist, Data, Krebsforschungszentrum, Softwareentwickler; Abzug: DKFZ.",
+  "reason": "Methodik: AI, PhD, Data Scientist, Data, Krebsforschungszentrum, Softwareentwickler; Abzug: DKFZ.",
   "refs": {
    "osm": [
     "relation/17815884"
@@ -1234,7 +1250,6 @@
    "12787-267279120826-S",
    "12787-269302121026-S",
    "12787-271019051026-S",
-   "12787-271911131026-S",
    "12787-272617221026-S",
    "13649-13465846AB-S"
   ],
@@ -1244,7 +1259,7 @@
   "lon": 8.455679,
   "meta_title": "dm-drogerie markt - dauerhaft günstig online kaufen",
   "name": "dm-drogerie markt GmbH + Co. KG",
-  "reason": "Methodik: KI, Data Scientist, Data Analyst, Data.",
+  "reason": "Methodik: KI, Data Scientist, Data.",
   "refs": {
    "osm": [
     "node/6597207390"
@@ -1274,14 +1289,16 @@
    "12787-270196071026-S",
    "12787-270258250926-S",
    "12787-270916290926-S",
-   "12787-273359021126-S"
+   "12787-273359021126-S",
+   "12787-273760091126-S",
+   "12787-273774091126-S"
   ],
   "key": "dmtech",
   "lat": 49.002831,
   "loc_source": "osm",
   "lon": 8.456892,
   "name": "dmTECH GmbH",
-  "reason": "Methodik: Machine Learning, AI, Computer Vision, Software.",
+  "reason": "Methodik: Machine Learning, AI, Computer Vision, Analytics, Software.",
   "refs": {
    "osm": [
     "node/6848347046"
@@ -1456,6 +1473,26 @@
   "website": "https://www.induktive-erwaermung.de/"
  },
  {
+  "address": "Brühler Weg 11a, 68723 Plankstadt",
+  "city": "Plankstadt",
+  "distance_km": 45.0,
+  "first_seen": "2026-11-16",
+  "job_refs": [
+   "10001-1004013279-S"
+  ],
+  "key": "em-energie-umwelttechnik",
+  "lat": 49.392,
+  "loc_source": "ba",
+  "lon": 8.5913685,
+  "name": "EM Energie + Umwelttechnik GmbH",
+  "reason": "Methodik: Modellierung; Sektor: Energie, Umwelttechnik.",
+  "score": 4,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
+ },
+ {
   "address": "Maria-Goeppert-Mayer-Straße 2, 76829 Landau in der Pfalz",
   "city": "Landau in der Pfalz",
   "distance_km": 27.9,
@@ -1537,7 +1574,7 @@
   "description": "deutsches Energieversorgungsunternehmen",
   "distance_km": 2.5,
   "first_seen": "2026-09-27",
-  "industry": "Energieindustrie; Energieversorgung",
+  "industry": "Energieversorgung; Energieindustrie",
   "key": "enbw-energie-baden-wuerttemberg",
   "lat": 49.006311,
   "loc_source": "seed",
@@ -3030,7 +3067,6 @@
   "first_seen": "2026-09-24",
   "job_refs": [
    "16752-r14241-S",
-   "16752-r15302-S",
    "16752-r15303-S",
    "16752-r5333-S"
   ],
@@ -3939,6 +3975,26 @@
   "website": "https://www.mall.info/"
  },
  {
+  "address": "Pfinztalstr. 24, 76227 Karlsruhe, Baden",
+  "city": "Karlsruhe, Baden",
+  "distance_km": 5.2,
+  "first_seen": "2026-11-16",
+  "job_refs": [
+   "10001-1004002581-S"
+  ],
+  "key": "markentrainer-werbeagentur",
+  "lat": 48.999222,
+  "loc_source": "ba",
+  "lon": 8.4738555,
+  "name": "Markentrainer Werbeagentur GmbH",
+  "reason": "Methodik: KI; Abzug: Werbeagentur.",
+  "score": 0,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
+ },
+ {
   "address": "Saupfercheckweg 1, 69117 Heidelberg",
   "city": "Heidelberg",
   "distance_km": 47.8,
@@ -4056,7 +4112,6 @@
   "distance_km": 44.6,
   "first_seen": "2026-10-26",
   "job_refs": [
-   "13151-1645814-1-S",
    "13151-1646538-1-S"
   ],
   "key": "mercedes-benz",
@@ -4064,14 +4119,14 @@
   "loc_source": "osm",
   "lon": 8.674677,
   "name": "Mercedes Benz",
-  "reason": "Methodik: Künstliche Intelligenz, AI, Research, Optimization.",
+  "reason": "Methodik: Künstliche Intelligenz.",
   "refs": {
    "osm": [
     "way/340583587",
     "way/68880172"
    ]
   },
-  "score": 5,
+  "score": 3,
   "score_method": "stichwörter",
   "sources": [
    "ba",
@@ -4499,6 +4554,7 @@
   "distance_km": 8.6,
   "first_seen": "2026-09-24",
   "job_refs": [
+   "19913-3000711794178801-S",
    "19913-3056331793919601-S",
    "19913-3065481793919601-S",
    "19913-3070401793919601-S",
@@ -4510,6 +4566,8 @@
    "19913-3079631793833201-S",
    "19913-3079741793833201-S",
    "19913-3080181793833201-S",
+   "19913-3084091794178801-S",
+   "19913-3085001794178801-S",
    "19913-3085121793142000-S",
    "19913-3087731793401200-S",
    "19913-3087851793401200-S"
@@ -4662,7 +4720,7 @@
   "description": "Deutsches Unternehmen für agentische Beschaffungssoftware zur Angebotsbewertung",
   "distance_km": 1.1,
   "first_seen": "2026-09-24",
-  "industry": "künstliche Intelligenz; Beschaffung; Softwareindustrie; Unternehmenssoftware",
+  "industry": "künstliche Intelligenz; Softwareindustrie; Beschaffung; Unternehmenssoftware",
   "key": "perspix-ai",
   "lat": 49.016667,
   "loc_source": "wikidata_hq",
@@ -4863,26 +4921,6 @@
   "website": "https://power.cloud/"
  },
  {
-  "address": "Carl-Benz-Straße 1, 76761 Rülzheim",
-  "city": "Rülzheim",
-  "distance_km": 19.3,
-  "first_seen": "2026-09-24",
-  "job_refs": [
-   "10001-1001597738-S"
-  ],
-  "key": "promedia-itk",
-  "lat": 49.1660162,
-  "loc_source": "ba",
-  "lon": 8.2993149,
-  "name": "Promedia ITK GmbH",
-  "reason": "Methodik: KI.",
-  "score": 2,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba"
-  ]
- },
- {
   "description": "German software developer",
   "distance_km": 1.1,
   "first_seen": "2026-09-24",
@@ -4942,7 +4980,7 @@
   "first_seen": "2026-09-24",
   "job_refs": [
    "10001-1003349792-S",
-   "10001-1003900679-S",
+   "10001-1003987649-S",
    "13644-313865-S"
   ],
   "key": "pta",
@@ -4950,8 +4988,8 @@
   "loc_source": "ba",
   "lon": 8.4139873,
   "name": "PTA GmbH",
-  "reason": "Methodik: KI, LLM, Software.",
-  "score": 5,
+  "reason": "Methodik: KI, LLM.",
+  "score": 4,
   "score_method": "stichwörter",
   "sources": [
    "ba"
@@ -5269,7 +5307,9 @@
    "15986-REF298153D-769d659-S",
    "15986-REF299035T-990c185-S",
    "15986-REF299637E-ca13d94-S",
-   "15986-REF300261C-e4c2220-S"
+   "15986-REF300261C-e4c2220-S",
+   "15986-REF300765L-5c6af0b-S",
+   "15986-REF300767N-ed96179-S"
   ],
   "key": "robert-bosch",
   "lat": 49.018267,
@@ -5443,26 +5483,6 @@
   ]
  },
  {
-  "address": "Spitalstr. 2, 76356 Weingarten (Baden)",
-  "city": "Weingarten (Baden)",
-  "distance_km": 10.2,
-  "first_seen": "2026-09-24",
-  "job_refs": [
-   "10001-1003016888-S"
-  ],
-  "key": "sav-pflegeleicht",
-  "lat": 49.0558989,
-  "loc_source": "ba",
-  "lon": 8.5217845,
-  "name": "SAV Pflegeleicht GmbH",
-  "reason": "Methodik: KI.",
-  "score": 2,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba"
-  ]
- },
- {
   "address": "Schöckstraße 1, 76534 Baden-Baden",
   "city": "Baden-Baden",
   "description": "Konzernobergesellschaft der Schöck-Gruppe",
@@ -5577,6 +5597,7 @@
   "distance_km": 50.0,
   "first_seen": "2026-09-24",
   "job_refs": [
+   "12117-YF-54007-YF-S",
    "19470-488223551-S"
   ],
   "key": "sew-eurodrive",
@@ -5614,7 +5635,7 @@
   "distance_km": 32.2,
   "first_seen": "2026-09-24",
   "key": "shcomputersysteme",
-  "lat": 49.292422,
+  "lat": 49.292426,
   "loc_source": "osm",
   "lon": 8.47827,
   "meta_description": "SHCware® ERP-Software: Ihre betriebswirtschaftliche Lösung von Konzeption bis Prozessoptimierung. Beratungstermin vereinbaren: 06232 663-0.",
@@ -5695,7 +5716,8 @@
   "distance_km": 6.2,
   "first_seen": "2026-10-26",
   "job_refs": [
-   "10001-1003894469-S"
+   "10001-1003894469-S",
+   "10001-1004003846-S"
   ],
   "key": "softproject",
   "lat": 48.95179828400006,
@@ -5890,7 +5912,7 @@
   "description": "kommunales Unternehmen der Stadt Baden-Baden",
   "distance_km": 29.7,
   "first_seen": "2026-09-27",
-  "industry": "Personenbeförderung im Nahverkehr zu Lande (ohne Taxis); Energie- und Wasserwirtschaft; elektrische Energietechnik; Gasversorgung; Wasserversorgung",
+  "industry": "Wasserversorgung; elektrische Energietechnik; Personenbeförderung im Nahverkehr zu Lande (ohne Taxis); Energie- und Wasserwirtschaft; Gasversorgung",
   "key": "stadtwerke-baden-baden",
   "lat": 48.766449,
   "loc_source": "nominatim",
@@ -5898,7 +5920,7 @@
   "meta_description": "Die Stadtwerke Baden-Baden sind ein Eigenbetrieb der Stadt Baden-Baden. Unsere Aufgabe ist die Belieferung mit Strom, Erdgas, Wasser und Wärme. Hinzu kommen der Betrieb der Bäder, die Dienstleistungen im Bereich Telekommunikation, der ÖPNV, die MerkurBergbahn und die Parkgaragen.",
   "meta_title": "Startseite - Stadtwerke Baden-Baden",
   "name": "Stadtwerke Baden-Baden",
-  "reason": "Sektor: Stadtwerke, Energie.",
+  "reason": "Sektor: Stadtwerke, Energietechnik.",
   "refs": {
    "wikidata": [
     "Q15638722"
@@ -6907,7 +6929,7 @@
   "first_seen": "2026-09-24",
   "industry": "Erziehung und Unterricht",
   "job_refs": [
-   "10001-1003973886-S"
+   "10001-1004009269-S"
   ],
   "key": "vorest",
   "lat": 48.890885,
@@ -7212,42 +7234,5 @@
   "sources": [
    "wikidata"
   ]
- },
- {
-  "address": "Lauterbergstraße 1-5, 76137 Karlsruhe",
-  "city": "Karlsruhe",
-  "description": "landwirtschaftliche Raiffeisen-Genossenschaft für Baden",
-  "distance_km": 1.1,
-  "first_seen": "2026-09-24",
-  "job_refs": [
-   "12951-0eb81ecb-9778-49fb--S"
-  ],
-  "key": "zg-raiffeisen",
-  "lat": 48.996684,
-  "loc_source": "osm",
-  "lon": 8.40561,
-  "meta_description": "Entdecken Sie alle Produkte der ZG Raiffeisen ► Haus und Garten ✔️ Baustoffe ✔️ Heizöl und Treibstoffe ✔️ Werkzeug und Maschinen ✔️ Ihr regionaler Partner.",
-  "meta_title": "ZG Raiffeisen – Das WIR liegt in unserer Natur",
-  "name": "ZG Raiffeisen",
-  "reason": "Sektor: Batteriespeicher, Photovoltaik.",
-  "refs": {
-   "osm": [
-    "node/6471047246"
-   ],
-   "wikidata": [
-    "Q136135"
-   ]
-  },
-  "score": 5,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba",
-   "osm",
-   "wikidata"
-  ],
-  "tags": [
-   "Firma"
-  ],
-  "website": "https://www.zg-raiffeisen.de/"
  }
 ]

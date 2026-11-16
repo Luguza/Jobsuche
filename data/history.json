@@ -1715,5 +1715,198 @@
    }
   ],
   "timestamp": "2026-11-09T04:22:35+00:00"
+ },
+ {
+  "companies": 272,
+  "jobs": 126,
+  "new_companies": [
+   {
+    "key": "acs-services",
+    "name": "ACS Services GmbH",
+    "score": 3
+   },
+   {
+    "key": "deutsche-bahn",
+    "name": "Deutsche Bahn AG",
+    "score": 3
+   },
+   {
+    "key": "em-energie-umwelttechnik",
+    "name": "EM Energie + Umwelttechnik GmbH",
+    "score": 4
+   },
+   {
+    "key": "markentrainer-werbeagentur",
+    "name": "Markentrainer Werbeagentur GmbH",
+    "score": 0
+   }
+  ],
+  "new_jobs": [
+   {
+    "company": "PTA GmbH",
+    "refnr": "10001-1003987649-S",
+    "title": "AI Engineer / KI-Entwickler – LLM & RAG (m/w/d)"
+   },
+   {
+    "company": "Aristech GmbH",
+    "refnr": "10001-1003990414-S",
+    "title": "Enterprise Sales Manager (m/w/d) - Conversational AI"
+   },
+   {
+    "company": "Markentrainer Werbeagentur GmbH",
+    "refnr": "10001-1004002581-S",
+    "title": "(Social Media) Creative Designer (m/w/d) mit KI-Fokus"
+   },
+   {
+    "company": "Deutsches Krebsforschungszentrum",
+    "refnr": "10001-1004003747-S",
+    "title": "PhD Positions in Agentic AI for Medical Image Analysis"
+   },
+   {
+    "company": "SoftProject GmbH",
+    "refnr": "10001-1004003846-S",
+    "title": "AI Engineer (m/f/d)"
+   },
+   {
+    "company": "VOREST AG",
+    "refnr": "10001-1004009269-S",
+    "title": "E-Learning Developer – UX & KI-Lernwelten (m/w/d)"
+   },
+   {
+    "company": "EM Energie + Umwelttechnik GmbH",
+    "refnr": "10001-1004013279-S",
+    "title": "Bauingenieur / Experte für BIM-Modellierung KAS (m/w/d)"
+   },
+   {
+    "company": "SEW-EURODRIVE GmbH & Co. KG",
+    "refnr": "12117-YF-54007-YF-S",
+    "title": "Bachelorand / Masterand - Robotik & AI in der Automatisierung (w/m/d)"
+   },
+   {
+    "company": "Deutsche Bahn AG",
+    "refnr": "12456-1643413-2-S",
+    "title": "Data Engineer:in"
+   },
+   {
+    "company": "dmTECH GmbH",
+    "refnr": "12787-273760091126-S",
+    "title": "Senior IT Inhouse Consultant Analytics & Reporting - Projektmanagement & Controlling (w/m/d)"
+   },
+   {
+    "company": "dmTECH GmbH",
+    "refnr": "12787-273774091126-S",
+    "title": "Platform Engineer (DevOps) - Snowflake & KI (w/m/d)"
+   },
+   {
+    "company": "ACS Services GmbH",
+    "refnr": "14087-PKIAXHV0MT3GBDT3-S",
+    "title": "Projektleiter Photovoltaik / Bauleiter Solarparks (m/w/d) - intern"
+   },
+   {
+    "company": "Robert Bosch GmbH",
+    "refnr": "15986-REF300765L-5c6af0b-S",
+    "title": "Pflichtpraktikum FEM Simulation elektrischer Antriebe"
+   },
+   {
+    "company": "Robert Bosch GmbH",
+    "refnr": "15986-REF300767N-ed96179-S",
+    "title": "Promotion - Prädiktive Modellierung von Silikongelen an der Schnittstelle von Polymerphysik und nume"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3000711794178801-S",
+    "title": "NTT DATA Deutschland SE: Lead Consultant AI & Cloud Development (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3084091794178801-S",
+    "title": "NTT DATA Deutschland SE: Strategic AI Alliance Manager (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3085001794178801-S",
+    "title": "NTT DATA Deutschland SE: Forward Deployed Engineer (w/m/x) - AI & Enterprise Solutions"
+   }
+  ],
+  "removed_companies": [
+   {
+    "key": "1komma5",
+    "name": "1Komma5° GmbH",
+    "score": 4
+   },
+   {
+    "key": "cactus",
+    "name": "Cactus GmbH",
+    "score": 2
+   },
+   {
+    "key": "promedia-itk",
+    "name": "Promedia ITK GmbH",
+    "score": 2
+   },
+   {
+    "key": "sav-pflegeleicht",
+    "name": "SAV Pflegeleicht GmbH",
+    "score": 2
+   },
+   {
+    "key": "zg-raiffeisen",
+    "name": "ZG Raiffeisen",
+    "score": 5
+   }
+  ],
+  "removed_jobs": [
+   {
+    "company": "Promedia ITK GmbH",
+    "refnr": "10001-1001597738-S",
+    "title": "Junior-Sales – ITK, VoIP & KI"
+   },
+   {
+    "company": "SAV Pflegeleicht GmbH",
+    "refnr": "10001-1003016888-S",
+    "title": "Wir suchen eine/n motivierte/n Mitarbeiter für KI & digitale Prozesse  (m/w/d)"
+   },
+   {
+    "company": "PTA GmbH",
+    "refnr": "10001-1003900679-S",
+    "title": "Software Engineer AI-driven Development / Agentic Coding (m/w/d)"
+   },
+   {
+    "company": "VOREST AG",
+    "refnr": "10001-1003973886-S",
+    "title": "E-Learning Developer – UX & KI-Lernwelten (m/w/d)"
+   },
+   {
+    "company": "dm-drogerie markt GmbH + Co.KG",
+    "refnr": "12787-271911131026-S",
+    "title": "Data Analyst Marktlogistik (w/m/d)"
+   },
+   {
+    "company": "ZG Raiffeisen eG",
+    "refnr": "12951-0eb81ecb-9778-49fb--S",
+    "title": "Kalkulator / Projektierer (m/w/d) - Photovoltaik & Batteriespeicher in Karlsruhe oder remote"
+   },
+   {
+    "company": "Mercedes-Benz Group AG",
+    "refnr": "13151-1645814-1-S",
+    "title": "Werkstudent AI Research Engineer for SLM Optimization (m/w/d/x)"
+   },
+   {
+    "company": "1Komma5° GmbH",
+    "refnr": "13635-2cbc247f_JB5273404-S",
+    "title": "Auftragsmanagement / Projektkoordination / Disposition (m/w/d) - Photovoltaik, Wärmepumpen & Energie"
+   },
+   {
+    "company": "Cactus GmbH",
+    "refnr": "13635-980f0996_JB5270645-S",
+    "title": "Werkstudent (m/w/d) KI-Prozessmanagement & Microsoft Copilot"
+   },
+   {
+    "company": "inovex GmbH",
+    "refnr": "16752-r15302-S",
+    "title": "Senior Data Engineer* Microsoft Fabric"
+   }
+  ],
+  "timestamp": "2026-11-16T04:25:38+00:00"
  }
 ]
