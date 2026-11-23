@@ -1908,5 +1908,468 @@
    }
   ],
   "timestamp": "2026-11-16T04:25:38+00:00"
+ },
+ {
+  "companies": 277,
+  "jobs": 129,
+  "new_companies": [
+   {
+    "key": "3imedia",
+    "name": "3iMedia",
+    "score": 2
+   },
+   {
+    "key": "ang",
+    "name": "ANG GmbH",
+    "score": 2
+   },
+   {
+    "key": "bgv-badische-versicherungen",
+    "name": "BGV / Badische Versicherungen",
+    "score": 0
+   },
+   {
+    "key": "energie-calw-encw",
+    "name": "Energie Calw GmbH ( ENCW )",
+    "score": 4
+   },
+   {
+    "key": "kube",
+    "name": "Kube",
+    "score": 3
+   },
+   {
+    "key": "mlp-finanzberatung",
+    "name": "MLP Finanzberatung SE",
+    "score": 0
+   },
+   {
+    "key": "nesto-software",
+    "name": "Nesto Software",
+    "score": 5
+   },
+   {
+    "key": "novotrend",
+    "name": "Novotrend",
+    "score": 2
+   },
+   {
+    "key": "schleupen",
+    "name": "Schleupen SE",
+    "score": 4
+   },
+   {
+    "key": "siemens",
+    "name": "Siemens AG",
+    "score": 3
+   },
+   {
+    "key": "starface",
+    "name": "Starface GmbH",
+    "score": 3
+   },
+   {
+    "key": "theo-bechtold-fensterfabrik-wintergaerten",
+    "name": "Theo Bechtold GmbH + Co. KG Fensterfabrik und Wintergärten",
+    "score": 5
+   }
+  ],
+  "new_jobs": [
+   {
+    "company": "Energie Calw GmbH ( ENCW )",
+    "refnr": "10001-1004032346-S",
+    "title": "Elektrotechnikermeister (m/w/d) – Photovoltaik & Energielösungen"
+   },
+   {
+    "company": "Schleupen SE",
+    "refnr": "10001-1004039398-S",
+    "title": "IT-Infrastructure Consultant Architekt Digitale Energiewende (m/w/d)"
+   },
+   {
+    "company": "ANG GmbH",
+    "refnr": "10001-1004047973-S",
+    "title": "KI-Prozessberater (m/w/d)"
+   },
+   {
+    "company": "SoftProject GmbH",
+    "refnr": "12117-YF-53087-YF-S",
+    "title": "Head of Data / AI Governance Consulting (m/w/d)"
+   },
+   {
+    "company": "Starface GmbH",
+    "refnr": "12288-5004217104-S",
+    "title": "Produktmanager - Künstliche Intelligenz / SaaS (m/w/d)"
+   },
+   {
+    "company": "Siemens AG",
+    "refnr": "12465-1654131-1-S",
+    "title": "Werkstudent (w/m/d) AI Automation"
+   },
+   {
+    "company": "Siemens AG",
+    "refnr": "12465-1656073-1-S",
+    "title": "Masterarbeit: AI in Manufacturing"
+   },
+   {
+    "company": "BGV Badische Versicherungen",
+    "refnr": "12688-REG-47488-RJA-S",
+    "title": "KI-Entwickler / AI Developer (m/w/d) - Generative AI, Python & Azure"
+   },
+   {
+    "company": "dmTECH GmbH",
+    "refnr": "12787-271164161126-S",
+    "title": "AI Frontend Engineer dmGPT (w/m/d)"
+   },
+   {
+    "company": "dmTECH GmbH",
+    "refnr": "12787-274227171126-S",
+    "title": "Senior Software Engineer - Payment & AI (w/m/d)"
+   },
+   {
+    "company": "dmTECH GmbH",
+    "refnr": "12787-274228171126-S",
+    "title": "Senior Technical Consultant - Payment & AI (w/m/d)"
+   },
+   {
+    "company": "Novotrend",
+    "refnr": "13644-120137-S",
+    "title": "Informatiker/Ingenieur/Physiker als Software-Entwickler (m/w/d)"
+   },
+   {
+    "company": "Novotrend",
+    "refnr": "13644-150972-S",
+    "title": "Informatiker/Ingenieure/Physiker als Projektingenieure (m/w/d)"
+   },
+   {
+    "company": "HMS Analytical Software",
+    "refnr": "13644-296843-S",
+    "title": "Quereinsteiger Physiker / Mathematiker als Software Engineer Data Analytics (mwd)"
+   },
+   {
+    "company": "Kube",
+    "refnr": "13644-314328-S",
+    "title": "Softwareentwickler:in für KI-Tools & Applikationen"
+   },
+   {
+    "company": "Nesto Software",
+    "refnr": "13644-314332-S",
+    "title": "Junior Data Scientist für automatische Dienstplanung (m/w/d)"
+   },
+   {
+    "company": "Theo Bechtold GmbH + Co. KG Fensterfabrik und Wintergärten",
+    "refnr": "15053-k40986.412-S",
+    "title": "Servicetechniker PV & Batteriespeicher (m/w/d)"
+   },
+   {
+    "company": "MLP Finanzberatung SE",
+    "refnr": "15307-1593-1804055-0-S",
+    "title": "AI Architect / Senior AI Expert (m/w/d)"
+   },
+   {
+    "company": "MLP Finanzberatung SE",
+    "refnr": "15307-1594-1804056-0-S",
+    "title": "AI Consultant (m/w/d)"
+   },
+   {
+    "company": "MLP Finanzberatung SE",
+    "refnr": "15307-1595-1804054-0-S",
+    "title": "AI Engineer (m/w/d)"
+   },
+   {
+    "company": "BridgingIT GmbH",
+    "refnr": "15835-00090300614001-S",
+    "title": "Senior AI Engineer & Consultant – Agentic Product Development (w|m|d)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3000711795129201-S",
+    "title": "NTT DATA Deutschland SE: Lead Consultant AI & Cloud Development (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3056331795129201-S",
+    "title": "NTT DATA Deutschland SE: Senior AI & GenAI Architect (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3065481795129201-S",
+    "title": "NTT DATA Deutschland SE: Head of Data & Analytics (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3070401795129201-S",
+    "title": "NTT DATA Deutschland SE: SAP AI Lead Architect (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3070741795129201-S",
+    "title": "NTT DATA Deutschland SE: SAP Data & Analytics (Senior) Consultant (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3074751795129201-S",
+    "title": "NTT DATA Deutschland SE: Senior AI Engineer (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3074991795129201-S",
+    "title": "NTT DATA Deutschland SE: Senior AI Client Delivery Manager (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3079521795042801-S",
+    "title": "NTT DATA Deutschland SE: AI Go-to-Market Large Deal Seller (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3079631795042801-S",
+    "title": "NTT DATA Deutschland SE: AI Go-to-Market Insurance DACH Lead/Managing Consultant (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3079741795042801-S",
+    "title": "NTT DATA Deutschland SE: AI Go-to-Market Banking DACH Lead (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3080181795042801-S",
+    "title": "NTT DATA Deutschland SE: AI Go-to-Market Insurance DACH Lead (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3084091795129201-S",
+    "title": "NTT DATA Deutschland SE: Strategic AI Alliance Manager (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3085001795129201-S",
+    "title": "NTT DATA Deutschland SE: Forward Deployed Engineer (w/m/x) - AI & Enterprise Solutions"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3085121794870001-S",
+    "title": "NTT DATA Deutschland SE: Lead Forward Deployed Engineer (w/m/x) - AI & Enterprise Solutions"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3087731795129201-S",
+    "title": "NTT DATA Deutschland SE: Lead Private AI Architect (w/m/x) - GenAI, LLM & Enterprise AI Platforms"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3087851795129201-S",
+    "title": "NTT DATA Deutschland SE: Forward Deployed Engineer (w/m/x) - AI & Enterprise Solutions 1 1"
+   }
+  ],
+  "removed_companies": [
+   {
+    "key": "bav-dienstsitz-aurich",
+    "name": "BAV Dienstsitz Aurich",
+    "score": 3
+   },
+   {
+    "key": "bellmer",
+    "name": "Bellmer GmbH",
+    "score": 2
+   },
+   {
+    "key": "deloitte",
+    "name": "Deloitte GmbH",
+    "score": 2
+   },
+   {
+    "key": "deutsche-bahn",
+    "name": "Deutsche Bahn AG",
+    "score": 3
+   },
+   {
+    "key": "hornbach-baumarkt-zentralverwaltung",
+    "name": "HORNBACH Baumarkt AG Zentralverwaltung",
+    "score": 2
+   },
+   {
+    "key": "mercedes-benz",
+    "name": "Mercedes Benz",
+    "score": 3
+   },
+   {
+    "key": "vorest",
+    "name": "VOREST AG",
+    "score": 2
+   }
+  ],
+  "removed_jobs": [
+   {
+    "company": "IONOS SE",
+    "refnr": "10001-1003543627-S",
+    "title": "Product Manager AI App & Sitebuilder (w/m/d) / 1579"
+   },
+   {
+    "company": "IONOS SE",
+    "refnr": "10001-1003546069-S",
+    "title": "Sr. Advisor AI Transformation & Automation – E-Commerce (w/m/d) / 1521"
+   },
+   {
+    "company": "HORNBACH Baumarkt AG Zentralverwaltung",
+    "refnr": "10001-1003596049-S",
+    "title": "IT Inhouse Consultant KI (gn)"
+   },
+   {
+    "company": "IONOS SE",
+    "refnr": "10001-1003612530-S",
+    "title": "AI Sales Strategy Manager (w/m/d)"
+   },
+   {
+    "company": "8com GmbH & Co. KG",
+    "refnr": "10001-1003750323-S",
+    "title": "IT-Projektmanager (m/w/d) – Cybersecurity & KI"
+   },
+   {
+    "company": "BAV Dienstsitz Aurich",
+    "refnr": "10001-1003904118-S",
+    "title": "Data Architect - HPC Administrator (m/w/d)"
+   },
+   {
+    "company": "Deutsches Krebsforschungszentrum",
+    "refnr": "10001-1003933689-S",
+    "title": "Data Scientist / Data Manager (m/w/d)"
+   },
+   {
+    "company": "Deutsches Krebsforschungszentrum",
+    "refnr": "10001-1003966225-S",
+    "title": "Softwareentwickler:in / Research Software Engineer (m/w/d) für medizinische Bildgebungs- und Analyse"
+   },
+   {
+    "company": "VOREST AG",
+    "refnr": "10001-1004009269-S",
+    "title": "E-Learning Developer – UX & KI-Lernwelten (m/w/d)"
+   },
+   {
+    "company": "Deutsche Bahn AG",
+    "refnr": "12456-1643413-2-S",
+    "title": "Data Engineer:in"
+   },
+   {
+    "company": "dm-drogerie markt GmbH + Co.KG",
+    "refnr": "12787-267279120826-S",
+    "title": "Data Scientist Warenflussmanagement (w/m/d)"
+   },
+   {
+    "company": "dmTECH GmbH",
+    "refnr": "12787-273359021126-S",
+    "title": "Senior Software Engineer - KI & Publishing Technology (w/m/d)"
+   },
+   {
+    "company": "dmTECH GmbH",
+    "refnr": "12787-273760091126-S",
+    "title": "Senior IT Inhouse Consultant Analytics & Reporting - Projektmanagement & Controlling (w/m/d)"
+   },
+   {
+    "company": "Mercedes-Benz Group AG",
+    "refnr": "13151-1646538-1-S",
+    "title": "Werkstudent*in Digitale Montageplanung, Automatisierung und Künstliche Intelligenz"
+   },
+   {
+    "company": "Deloitte GmbH",
+    "refnr": "15794-470192_49894-1-S",
+    "title": "Senior Conversational AI & ML Solution Engineer (m/w/d)"
+   },
+   {
+    "company": "BridgingIT GmbH",
+    "refnr": "15835-00090300534001-S",
+    "title": "Consultant IT Business Analyse Future Energy & Utilities (w|m|d)"
+   },
+   {
+    "company": "Bellmer GmbH",
+    "refnr": "17338-715d8e4284b8439aaf-S",
+    "title": "Mitarbeiter Digitalisierung & KI (m/w/d) - Hybrid"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3000711794178801-S",
+    "title": "NTT DATA Deutschland SE: Lead Consultant AI & Cloud Development (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3056331793919601-S",
+    "title": "NTT DATA Deutschland SE: Senior AI & GenAI Architect (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3065481793919601-S",
+    "title": "NTT DATA Deutschland SE: Head of Data & Analytics (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3070401793919601-S",
+    "title": "NTT DATA Deutschland SE: SAP AI Lead Architect (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3070521793919601-S",
+    "title": "NTT DATA Deutschland SE: SAP Data & Analytics (Senior) Managing Consultant (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3070741793919601-S",
+    "title": "NTT DATA Deutschland SE: SAP Data & Analytics (Senior) Consultant (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3074751793919601-S",
+    "title": "NTT DATA Deutschland SE: Senior AI Engineer (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3074991793919601-S",
+    "title": "NTT DATA Deutschland SE: Senior AI Client Delivery Manager (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3079521793833201-S",
+    "title": "NTT DATA Deutschland SE: AI Go-to-Market Large Deal Seller (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3079631793833201-S",
+    "title": "NTT DATA Deutschland SE: AI Go-to-Market Insurance DACH Lead/Managing Consultant (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3079741793833201-S",
+    "title": "NTT DATA Deutschland SE: AI Go-to-Market Banking DACH Lead (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3080181793833201-S",
+    "title": "NTT DATA Deutschland SE: AI Go-to-Market Insurance DACH Lead (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3084091794178801-S",
+    "title": "NTT DATA Deutschland SE: Strategic AI Alliance Manager (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3085001794178801-S",
+    "title": "NTT DATA Deutschland SE: Forward Deployed Engineer (w/m/x) - AI & Enterprise Solutions"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3085121793142000-S",
+    "title": "NTT DATA Deutschland SE: Lead Forward Deployed Engineer (w/m/x) - AI & Enterprise Solutions"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3087731793401200-S",
+    "title": "NTT DATA Deutschland SE: Lead Private AI Architect (w/m/x) - GenAI, LLM & Enterprise AI Platforms"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3087851793401200-S",
+    "title": "NTT DATA Deutschland SE: Forward Deployed Engineer (w/m/x) - AI & Enterprise Solutions 1 1"
+   }
+  ],
+  "timestamp": "2026-11-23T04:23:55+00:00"
  }
 ]

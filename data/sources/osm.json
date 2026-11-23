@@ -2697,16 +2697,6 @@
   }
  },
  {
-  "id": "node/11412078485",
-  "lat": 49.035885,
-  "lon": 8.436169,
-  "name": "Ulrich Kunststofftechnik",
-  "tags": {
-   "office": "company",
-   "website": "https://www.ulrich-kunststofftechnik.com/"
-  }
- },
- {
   "id": "node/11415724177",
   "lat": 49.36608,
   "lon": 8.524743,
@@ -8390,8 +8380,10 @@
    "addr:housenumber": "35",
    "addr:postcode": "69190",
    "addr:street": "Robert-Bosch-Straße",
+   "contact:website": "https://www.adesso.de/de/unternehmen/standorte/walldorf.jsp",
    "office": "it",
-   "website": "https://www.adesso.de"
+   "website": "https://www.adesso.de",
+   "wikidata": "Q356474"
   }
  },
  {
@@ -11353,6 +11345,40 @@
   }
  },
  {
+  "id": "node/14397305342",
+  "lat": 49.169677,
+  "lon": 9.038863,
+  "name": "Entrümpelung E. + L. Schmalz GbR",
+  "tags": {
+   "office": "company",
+   "website": "https://www.entruempelung-schmalz.de/"
+  }
+ },
+ {
+  "id": "node/14397305343",
+  "lat": 49.170608,
+  "lon": 9.034871,
+  "name": "Inbo Oberflächentechnik",
+  "tags": {
+   "office": "company",
+   "website": "https://inbo.net/"
+  }
+ },
+ {
+  "id": "node/14397305348",
+  "lat": 49.170691,
+  "lon": 9.038769,
+  "name": "Bolzenschweisstechnik Bsk + BTV",
+  "tags": {
+   "addr:city": "Massenbachhausen",
+   "addr:housenumber": "25",
+   "addr:postcode": "74252",
+   "addr:street": "Daimlerstraße",
+   "office": "company",
+   "website": "https://www.stud-welding.de/"
+  }
+ },
+ {
   "id": "node/1510129022",
   "lat": 48.998396,
   "lon": 8.439782,
@@ -11781,18 +11807,6 @@
   "tags": {
    "office": "company",
    "website": "https://www.ltb-leitungsbau.de/Bauabteilung_Sued.html"
-  }
- },
- {
-  "id": "node/1853971127",
-  "lat": 49.418775,
-  "lon": 8.515682,
-  "name": "CERTEX Lifting & Service GmbH",
-  "tags": {
-   "addr:housenumber": "23",
-   "addr:street": "Dortmunder Straße",
-   "office": "company",
-   "website": "https://www.certex.de/"
   }
  },
  {
@@ -21155,20 +21169,6 @@
   }
  },
  {
-  "id": "node/5212850434",
-  "lat": 49.035554,
-  "lon": 8.435902,
-  "name": "S&O GmbH",
-  "tags": {
-   "addr:city": "Karlsruhe",
-   "addr:housenumber": "14e",
-   "addr:postcode": "76139",
-   "addr:street": "Schneidemühler Straße",
-   "contact:website": "https://s-und-o.de/",
-   "office": "company"
-  }
- },
- {
   "id": "node/5230110411",
   "lat": 49.0002,
   "lon": 8.467342,
@@ -24638,8 +24638,10 @@
    "addr:housenumber": "8",
    "addr:postcode": "76131",
    "addr:street": "Frühlingstraße",
+   "contact:website": "https://www.adesso.de/de/unternehmen/standorte/karlsruhe.jsp",
    "office": "it",
-   "website": "https://www.adesso.de"
+   "website": "https://www.adesso.de",
+   "wikidata": "Q356474"
   }
  },
  {
@@ -29736,6 +29738,21 @@
   }
  },
  {
+  "id": "relation/22075345",
+  "lat": 49.012013,
+  "lon": 8.424636,
+  "name": "FZI Forschungszentrum Informatik",
+  "tags": {
+   "addr:city": "Karlsruhe",
+   "addr:housenumber": "10-14",
+   "addr:postcode": "76131",
+   "addr:street": "Haid-und-Neu-Straße",
+   "amenity": "research_institute",
+   "contact:website": "https://www.fzi.de",
+   "wikidata": "Q1276279"
+  }
+ },
+ {
   "id": "relation/25963",
   "lat": 49.412057,
   "lon": 8.675554,
@@ -31986,17 +32003,6 @@
   }
  },
  {
-  "id": "way/174734600",
-  "lat": 49.419332,
-  "lon": 8.515533,
-  "name": "Köhler GmbH Schrott und Metalle",
-  "tags": {
-   "addr:housenumber": "9",
-   "addr:street": "Dortmunder Straße",
-   "office": "company"
-  }
- },
- {
   "id": "way/174734609",
   "lat": 49.418771,
   "lon": 8.513044,
@@ -32053,8 +32059,8 @@
  },
  {
   "id": "way/174766098",
-  "lat": 49.420987,
-  "lon": 8.517589,
+  "lat": 49.420943,
+  "lon": 8.517582,
   "name": "Huff GmbH Aussenanlagen",
   "tags": {
    "addr:housenumber": "45",
@@ -34793,21 +34799,6 @@
   "name": "Bosch - Geschäftsbereich EM (Bau 115 / 117)",
   "tags": {
    "man_made": "works"
-  }
- },
- {
-  "id": "way/350143662",
-  "lat": 49.012013,
-  "lon": 8.424636,
-  "name": "FZI Forschungszentrum Informatik",
-  "tags": {
-   "addr:city": "Karlsruhe",
-   "addr:housenumber": "10-14",
-   "addr:postcode": "76131",
-   "addr:street": "Haid-und-Neu-Straße",
-   "amenity": "research_institute",
-   "contact:website": "https://www.fzi.de",
-   "wikidata": "Q1276279"
   }
  },
  {
@@ -39084,6 +39075,15 @@
    "addr:street": "Europastraße",
    "office": "it",
    "website": "https://www.8com.de/cyber-defense-center"
+  }
+ },
+ {
+  "id": "way/856083174",
+  "lat": 49.170388,
+  "lon": 9.037131,
+  "name": "Endurance Werk 4",
+  "tags": {
+   "man_made": "works"
   }
  },
  {

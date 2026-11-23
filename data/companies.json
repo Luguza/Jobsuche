@@ -20,13 +20,40 @@
   ]
  },
  {
+  "address": "Johann-Georg-Schlosser-Straße 14, Karlsruhe",
+  "city": "Karlsruhe",
+  "distance_km": 5.7,
+  "first_seen": "2026-11-23",
+  "key": "3imedia",
+  "lat": 49.057885,
+  "loc_source": "osm",
+  "lon": 8.399334,
+  "meta_description": "3iMedia ist Ihr Partner für IT-Services, Telekommunikation & KI (Kimiko®). Über 30 Jahre Erfahrung & ISO-27001-zertifiziert. Jetzt beraten lassen!",
+  "meta_title": "ITK-Systemhaus & KI-Lösungen für B2B | 3iMedia Karlsruhe",
+  "name": "3iMedia",
+  "reason": "Methodik: KI.",
+  "refs": {
+   "osm": [
+    "node/14275087707"
+   ]
+  },
+  "score": 2,
+  "score_method": "stichwörter",
+  "sources": [
+   "osm"
+  ],
+  "tags": [
+   "IT"
+  ],
+  "website": "https://www.3imedia.de/"
+ },
+ {
   "address": "Europastraße 32, 67433 Neustadt an der Weinstraße",
   "city": "Neustadt an der Weinstraße",
   "distance_km": 41.2,
   "first_seen": "2026-09-24",
   "job_refs": [
-   "10001-1003638664-S",
-   "10001-1003750323-S"
+   "10001-1003638664-S"
   ],
   "key": "8com",
   "lat": 49.339484,
@@ -506,6 +533,26 @@
   "website": "https://www.andrena.de/"
  },
  {
+  "address": "76131 Karlsruhe, Baden",
+  "city": "Karlsruhe, Baden",
+  "distance_km": 0.8,
+  "first_seen": "2026-11-23",
+  "job_refs": [
+   "10001-1004047973-S"
+  ],
+  "key": "ang",
+  "lat": 49.006995512,
+  "loc_source": "ba",
+  "lon": 8.413987327,
+  "name": "ANG GmbH",
+  "reason": "Methodik: KI.",
+  "score": 2,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
+ },
+ {
   "description": "Karlsruher Unternehmen",
   "distance_km": 1.1,
   "first_seen": "2026-09-24",
@@ -654,26 +701,6 @@
   "website": "https://www.balcke-duerr.com/"
  },
  {
-  "address": "76187 Karlsruhe, Baden",
-  "city": "Karlsruhe, Baden",
-  "distance_km": 5.7,
-  "first_seen": "2026-10-26",
-  "job_refs": [
-   "10001-1003904118-S"
-  ],
-  "key": "bav-dienstsitz-aurich",
-  "lat": 49.0371748,
-  "loc_source": "ba",
-  "lon": 8.340292,
-  "name": "BAV Dienstsitz Aurich",
-  "reason": "Methodik: Data, HPC.",
-  "score": 3,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba"
-  ]
- },
- {
   "address": "Heidigstraße 11, 76709 Kronau",
   "city": "Kronau",
   "distance_km": 28.1,
@@ -721,24 +748,32 @@
   ]
  },
  {
-  "address": "Hauptstrasse 37, 75210 Keltern",
-  "city": "Keltern",
-  "distance_km": 16.9,
-  "first_seen": "2026-10-26",
+  "distance_km": 1.6,
+  "first_seen": "2026-11-23",
   "job_refs": [
-   "17338-715d8e4284b8439aaf-S"
+   "12688-REG-47488-RJA-S"
   ],
-  "key": "bellmer",
-  "lat": 48.887271,
-  "loc_source": "ba",
-  "lon": 8.5468275,
-  "name": "Bellmer GmbH",
-  "reason": "Methodik: KI.",
-  "score": 2,
+  "key": "bgv-badische-versicherungen",
+  "lat": 49.006462,
+  "loc_source": "osm",
+  "lon": 8.425888,
+  "name": "BGV / Badische Versicherungen",
+  "reason": "Methodik: KI; Abzug: Versicherungen.",
+  "refs": {
+   "osm": [
+    "relation/7032252"
+   ]
+  },
+  "score": 0,
   "score_method": "stichwörter",
   "sources": [
-   "ba"
-  ]
+   "ba",
+   "osm"
+  ],
+  "tags": [
+   "Firma"
+  ],
+  "website": "https://www.bgv.de/"
  },
  {
   "address": "Am Rüppurrer Schloss 1, 76199 Karlsruhe",
@@ -823,7 +858,7 @@
   "first_seen": "2026-09-24",
   "job_refs": [
    "15835-0009030049f001-S",
-   "15835-00090300534001-S"
+   "15835-00090300614001-S"
   ],
   "key": "bridgingit",
   "lat": 49.003983,
@@ -832,13 +867,13 @@
   "meta_description": "bridgingIT ist das eigenstÃ¤ndige Beratungsunternehmen, das mit Verantwortungsbewusstsein und persÃ¶nlicher NÃ¤he aktiv Dinge zu erfolgreichen LÃ¶sungen verbindet.",
   "meta_title": "Startseite | bridgingIT",
   "name": "BridgingIT",
-  "reason": "Methodik: KI; Sektor: Utilities, Energy.",
+  "reason": "Methodik: KI.",
   "refs": {
    "osm": [
     "node/4078945376"
    ]
   },
-  "score": 6,
+  "score": 2,
   "score_method": "stichwörter",
   "sources": [
    "ba",
@@ -980,57 +1015,6 @@
   "website": "https://dellcon.de/"
  },
  {
-  "address": "Walldorf, Baden",
-  "city": "Walldorf, Baden",
-  "distance_km": 36.8,
-  "first_seen": "2026-11-02",
-  "job_refs": [
-   "15794-470192_49894-1-S"
-  ],
-  "key": "deloitte",
-  "lat": 49.3001067,
-  "loc_source": "ba",
-  "lon": 8.6374519,
-  "name": "Deloitte GmbH",
-  "reason": "Methodik: AI.",
-  "score": 2,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba"
-  ]
- },
- {
-  "address": "Poststraße 3, 76137 Karlsruhe",
-  "city": "Karlsruhe",
-  "description": "Beschaffung Infrastruktur Region Südwest, Operativer Einkauf Region West/Süd",
-  "distance_km": 1.4,
-  "first_seen": "2026-11-16",
-  "job_refs": [
-   "12456-1643413-2-S"
-  ],
-  "key": "deutsche-bahn",
-  "lat": 48.994625,
-  "loc_source": "osm",
-  "lon": 8.402541,
-  "name": "Deutsche Bahn AG",
-  "reason": "Methodik: Data Engineer, Data.",
-  "refs": {
-   "osm": [
-    "node/10891947552",
-    "node/9789239365"
-   ]
-  },
-  "score": 3,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba",
-   "osm"
-  ],
-  "tags": [
-   "Firma"
-  ]
- },
- {
   "distance_km": 36.7,
   "first_seen": "2026-09-24",
   "key": "deutsche-energieoptimierung",
@@ -1088,8 +1072,6 @@
   "first_seen": "2026-11-02",
   "industry": "Forschung; Krankenhäuser und Rehabilitationskliniken",
   "job_refs": [
-   "10001-1003933689-S",
-   "10001-1003966225-S",
    "10001-1004003747-S"
   ],
   "key": "deutsches-krebsforschungszentrum",
@@ -1099,7 +1081,7 @@
   "meta_description": "Das Deutsche Krebsforschungszentrum (DKFZ) ist mit mehr als 3.000 Mitarbeiterinnen und Mitarbeitern die größte biomedizinische Forschungseinrichtung in Deutschland. Über 1000 Wissenschaftlerinnen und Wissenschaftler erforschen im DKFZ, wie Krebs entsteht, erfassen Krebsrisikofaktoren und suchen nach neuen Strategien, die verhindern, dass Menschen an Krebs erkranken. Sie entwickeln neue Methoden, m",
   "meta_title": "Startseite - Deutsches Krebsforschungszentrum",
   "name": "Deutsches Krebsforschungszentrum",
-  "reason": "Methodik: AI, PhD, Data Scientist, Data, Krebsforschungszentrum, Softwareentwickler; Abzug: DKFZ.",
+  "reason": "Methodik: AI, PhD, Krebsforschungszentrum; Abzug: DKFZ.",
   "refs": {
    "osm": [
     "relation/17815884"
@@ -1108,7 +1090,7 @@
     "Q449325"
    ]
   },
-  "score": 1,
+  "score": 0,
   "score_method": "stichwörter",
   "sources": [
    "ba",
@@ -1247,7 +1229,6 @@
   "first_seen": "2026-09-24",
   "industry": "Drogerie",
   "job_refs": [
-   "12787-267279120826-S",
    "12787-269302121026-S",
    "12787-271019051026-S",
    "12787-272617221026-S",
@@ -1289,16 +1270,17 @@
    "12787-270196071026-S",
    "12787-270258250926-S",
    "12787-270916290926-S",
-   "12787-273359021126-S",
-   "12787-273760091126-S",
-   "12787-273774091126-S"
+   "12787-271164161126-S",
+   "12787-273774091126-S",
+   "12787-274227171126-S",
+   "12787-274228171126-S"
   ],
   "key": "dmtech",
   "lat": 49.002831,
   "loc_source": "osm",
   "lon": 8.456892,
   "name": "dmTECH GmbH",
-  "reason": "Methodik: Machine Learning, AI, Computer Vision, Analytics, Software.",
+  "reason": "Methodik: Machine Learning, AI, Computer Vision, Software.",
   "refs": {
    "osm": [
     "node/6848347046"
@@ -1658,6 +1640,26 @@
   ],
   "tags": [
    "Energieversorger"
+  ]
+ },
+ {
+  "address": "Herdweg 4, 75391 Gechingen, Kreis Calw",
+  "city": "Gechingen, Kreis Calw",
+  "distance_km": 46.2,
+  "first_seen": "2026-11-23",
+  "job_refs": [
+   "10001-1004032346-S"
+  ],
+  "key": "energie-calw-encw",
+  "lat": 48.69255891,
+  "loc_source": "ba",
+  "lon": 8.815737073,
+  "name": "Energie Calw GmbH ( ENCW )",
+  "reason": "Sektor: Photovoltaik, Energie.",
+  "score": 4,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
   ]
  },
  {
@@ -2145,7 +2147,7 @@
   "reason": "Methodik: Künstliche Intelligenz, Forschungszentrum, Informatik; Sektor: Smart Grids, Energie.",
   "refs": {
    "osm": [
-    "way/350143662"
+    "relation/22075345"
    ],
    "wikidata": [
     "Q1276279"
@@ -2553,9 +2555,9 @@
    "19175-0068277696-S"
   ],
   "key": "heigit-ggmbh",
-  "lat": 49.418937,
+  "lat": 49.418939375,
   "loc_source": "ba",
-  "lon": 8.6758425,
+  "lon": 8.675843947,
   "name": "HeiGIT gGmbH",
   "reason": "Methodik: Machine Learning.",
   "score": 3,
@@ -2702,6 +2704,9 @@
   "city": "Heidelberg",
   "distance_km": 48.1,
   "first_seen": "2026-09-24",
+  "job_refs": [
+   "13644-296843-S"
+  ],
   "key": "hms-analytical-software",
   "lat": 49.40407,
   "loc_source": "osm",
@@ -2709,7 +2714,7 @@
   "meta_description": "Ihr Full-Service-Partner für Data-Science- und Softwarelösungen, von der Konzeption bis zur Operationalisierung: Starten Sie jetzt mit uns durch!",
   "meta_title": "Datenanalyse und GenAI für Unternehmen: HMS Analytical Software",
   "name": "HMS Analytical Software",
-  "reason": "Methodik: Data-Science, Datenanalyse, Data, Software.",
+  "reason": "Methodik: Data-Science, Datenanalyse, Data, Physiker, Software.",
   "refs": {
    "osm": [
     "node/7278441831"
@@ -2718,6 +2723,7 @@
   "score": 5,
   "score_method": "stichwörter",
   "sources": [
+   "ba",
    "osm"
   ],
   "tags": [
@@ -2752,26 +2758,6 @@
   "website": "https://www.hofmann-energien.de/"
  },
  {
-  "address": "Hornbachstr. 11, 76879 Bornheim, Pfalz",
-  "city": "Bornheim, Pfalz",
-  "distance_km": 28.6,
-  "first_seen": "2026-09-24",
-  "job_refs": [
-   "10001-1003596049-S"
-  ],
-  "key": "hornbach-baumarkt-zentralverwaltung",
-  "lat": 49.21497,
-  "loc_source": "ba",
-  "lon": 8.1745515,
-  "name": "HORNBACH Baumarkt AG Zentralverwaltung",
-  "reason": "Methodik: KI.",
-  "score": 2,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba"
-  ]
- },
- {
   "address": "Karlsruher Straße 88, 76139 Karlsruhe",
   "city": "Karlsruhe",
   "distance_km": 3.8,
@@ -2803,7 +2789,7 @@
   "description": "Deutsches Unternehmen, das quantenphysikbasierte Simulationssoftware für Spektroskopie und NMR-Analytik entwickelt.",
   "distance_km": 1.1,
   "first_seen": "2026-09-24",
-  "industry": "Quantenmechanik; Kernspinresonanzspektroskopie",
+  "industry": "Kernspinresonanzspektroskopie; Quantenmechanik",
   "key": "hqs-quantum-simulations",
   "lat": 49.016667,
   "loc_source": "wikidata_hq",
@@ -3370,9 +3356,6 @@
   "distance_km": 1.6,
   "first_seen": "2026-09-24",
   "job_refs": [
-   "10001-1003543627-S",
-   "10001-1003546069-S",
-   "10001-1003612530-S",
    "10001-1003934037-S"
   ],
   "key": "ionos",
@@ -3781,6 +3764,26 @@
   "website": "https://www.krumedia.de/"
  },
  {
+  "address": "71287 Weissach, Württemberg",
+  "city": "Weissach, Württemberg",
+  "distance_km": 41.8,
+  "first_seen": "2026-11-23",
+  "job_refs": [
+   "13644-314328-S"
+  ],
+  "key": "kube",
+  "lat": 48.8396507,
+  "loc_source": "ba",
+  "lon": 8.9141049,
+  "name": "Kube",
+  "reason": "Methodik: KI, Softwareentwickler.",
+  "score": 3,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
+ },
+ {
   "description": "Unternehmensgruppe mit Sitz in Heidelberg",
   "distance_km": 47.3,
   "first_seen": "2026-09-24",
@@ -4107,37 +4110,6 @@
   "website": "https://www.melter.de/"
  },
  {
-  "address": "Zeppelinstraße 21, 76275 Ettlingen",
-  "city": "Ettlingen",
-  "distance_km": 44.6,
-  "first_seen": "2026-10-26",
-  "job_refs": [
-   "13151-1646538-1-S"
-  ],
-  "key": "mercedes-benz",
-  "lat": 49.366225,
-  "loc_source": "osm",
-  "lon": 8.674677,
-  "name": "Mercedes Benz",
-  "reason": "Methodik: Künstliche Intelligenz.",
-  "refs": {
-   "osm": [
-    "way/340583587",
-    "way/68880172"
-   ]
-  },
-  "score": 3,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba",
-   "osm"
-  ],
-  "tags": [
-   "Firma",
-   "Werk/Produktion"
-  ]
- },
- {
   "description": "Deutsches Softwareunternehmen",
   "distance_km": 37.2,
   "first_seen": "2026-09-24",
@@ -4299,6 +4271,28 @@
    "Firma"
   ],
   "website": "https://www.ml-eingabesysteme.de/"
+ },
+ {
+  "address": "Alte Heerstraße 40, 69168 Wiesloch",
+  "city": "Wiesloch",
+  "distance_km": 38.0,
+  "first_seen": "2026-11-23",
+  "job_refs": [
+   "15307-1593-1804055-0-S",
+   "15307-1594-1804056-0-S",
+   "15307-1595-1804054-0-S"
+  ],
+  "key": "mlp-finanzberatung",
+  "lat": 49.2972203,
+  "loc_source": "ba",
+  "lon": 8.6789236,
+  "name": "MLP Finanzberatung SE",
+  "reason": "Methodik: AI; Abzug: Finanzberatung.",
+  "score": 0,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
  },
  {
   "address": "Ziegelhausener Straße 2, 68775 Ketsch",
@@ -4470,6 +4464,26 @@
   "website": "http://www.nero.com/"
  },
  {
+  "address": "76133 Karlsruhe, Baden",
+  "city": "Karlsruhe, Baden",
+  "distance_km": 1.2,
+  "first_seen": "2026-11-23",
+  "job_refs": [
+   "13644-314332-S"
+  ],
+  "key": "nesto-software",
+  "lat": 49.0130301,
+  "loc_source": "ba",
+  "lon": 8.3905711,
+  "name": "Nesto Software",
+  "reason": "Methodik: Data Scientist, Data, Software.",
+  "score": 5,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
+ },
+ {
   "address": "Zeppelinstraße 15-19, 76275 Ettlingen",
   "city": "Karlsruhe",
   "distance_km": 5.6,
@@ -4549,33 +4563,53 @@
   ]
  },
  {
+  "address": "69115 Heidelberg, Neckar",
+  "city": "Heidelberg, Neckar",
+  "distance_km": 48.6,
+  "first_seen": "2026-11-23",
+  "job_refs": [
+   "13644-120137-S",
+   "13644-150972-S"
+  ],
+  "key": "novotrend",
+  "lat": 49.4045988,
+  "loc_source": "ba",
+  "lon": 8.6809657,
+  "name": "Novotrend",
+  "reason": "Methodik: Physiker, Informatiker.",
+  "score": 2,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
+ },
+ {
   "address": "76275 Ettlingen",
   "city": "Ettlingen",
-  "distance_km": 8.6,
+  "distance_km": 8.5,
   "first_seen": "2026-09-24",
   "job_refs": [
-   "19913-3000711794178801-S",
-   "19913-3056331793919601-S",
-   "19913-3065481793919601-S",
-   "19913-3070401793919601-S",
-   "19913-3070521793919601-S",
-   "19913-3070741793919601-S",
-   "19913-3074751793919601-S",
-   "19913-3074991793919601-S",
-   "19913-3079521793833201-S",
-   "19913-3079631793833201-S",
-   "19913-3079741793833201-S",
-   "19913-3080181793833201-S",
-   "19913-3084091794178801-S",
-   "19913-3085001794178801-S",
-   "19913-3085121793142000-S",
-   "19913-3087731793401200-S",
-   "19913-3087851793401200-S"
+   "19913-3000711795129201-S",
+   "19913-3056331795129201-S",
+   "19913-3065481795129201-S",
+   "19913-3070401795129201-S",
+   "19913-3070741795129201-S",
+   "19913-3074751795129201-S",
+   "19913-3074991795129201-S",
+   "19913-3079521795042801-S",
+   "19913-3079631795042801-S",
+   "19913-3079741795042801-S",
+   "19913-3080181795042801-S",
+   "19913-3084091795129201-S",
+   "19913-3085001795129201-S",
+   "19913-3085121794870001-S",
+   "19913-3087731795129201-S",
+   "19913-3087851795129201-S"
   ],
   "key": "ntt-data-deutschland",
-  "lat": 48.9299217,
+  "lat": 48.9302958,
   "loc_source": "ba",
-  "lon": 8.4036437,
+  "lon": 8.4041385,
   "name": "NTT DATA Deutschland SE",
   "reason": "Methodik: AI, LLM, Analytics, DATA.",
   "score": 5,
@@ -4720,7 +4754,7 @@
   "description": "Deutsches Unternehmen für agentische Beschaffungssoftware zur Angebotsbewertung",
   "distance_km": 1.1,
   "first_seen": "2026-09-24",
-  "industry": "künstliche Intelligenz; Softwareindustrie; Beschaffung; Unternehmenssoftware",
+  "industry": "künstliche Intelligenz; Softwareindustrie; Unternehmenssoftware; Beschaffung",
   "key": "perspix-ai",
   "lat": 49.016667,
   "loc_source": "wikidata_hq",
@@ -4779,9 +4813,9 @@
    "14225-763e7703ab9de217-S"
   ],
   "key": "photargo",
-  "lat": 49.044573,
+  "lat": 49.0445768,
   "loc_source": "ba",
-  "lon": 8.3901645,
+  "lon": 8.3901638,
   "name": "Photargo GmbH",
   "reason": "Sektor: Photovoltaik.",
   "score": 3,
@@ -5483,6 +5517,26 @@
   ]
  },
  {
+  "address": "Otto-Hahn-Str. 20, 76275 Ettlingen",
+  "city": "Ettlingen",
+  "distance_km": 7.3,
+  "first_seen": "2026-11-23",
+  "job_refs": [
+   "10001-1004039398-S"
+  ],
+  "key": "schleupen",
+  "lat": 48.9437208,
+  "loc_source": "ba",
+  "lon": 8.3775118,
+  "name": "Schleupen SE",
+  "reason": "Sektor: Energiewende.",
+  "score": 4,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
+ },
+ {
   "address": "Schöckstraße 1, 76534 Baden-Baden",
   "city": "Baden-Baden",
   "description": "Konzernobergesellschaft der Schöck-Gruppe",
@@ -5658,6 +5712,27 @@
   "website": "https://www.shcom.de/"
  },
  {
+  "address": "76131 Karlsruhe, Baden",
+  "city": "Karlsruhe, Baden",
+  "distance_km": 2.4,
+  "first_seen": "2026-11-23",
+  "job_refs": [
+   "12465-1654131-1-S",
+   "12465-1656073-1-S"
+  ],
+  "key": "siemens",
+  "lat": 49.0238672,
+  "loc_source": "ba",
+  "lon": 8.4248419,
+  "name": "Siemens AG",
+  "reason": "Methodik: AI, Masterarbeit.",
+  "score": 3,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
+ },
+ {
   "address": "76187 Karlsruhe, Baden",
   "city": "Karlsruhe, Baden",
   "distance_km": 5.7,
@@ -5717,7 +5792,8 @@
   "first_seen": "2026-10-26",
   "job_refs": [
    "10001-1003894469-S",
-   "10001-1004003846-S"
+   "10001-1004003846-S",
+   "12117-YF-53087-YF-S"
   ],
   "key": "softproject",
   "lat": 48.95179828400006,
@@ -5735,7 +5811,7 @@
   "description": "Deutsches Unternehmen für die Organisation europäischer Fachmessen und Konferenzen der Energiebranche",
   "distance_km": 25.4,
   "first_seen": "2026-09-24",
-  "industry": "Event-Management; Messewirtschaft",
+  "industry": "Messewirtschaft; Event-Management",
   "key": "solar-promotion",
   "lat": 48.890885,
   "loc_source": "wikidata_hq",
@@ -5912,7 +5988,7 @@
   "description": "kommunales Unternehmen der Stadt Baden-Baden",
   "distance_km": 29.7,
   "first_seen": "2026-09-27",
-  "industry": "Wasserversorgung; elektrische Energietechnik; Personenbeförderung im Nahverkehr zu Lande (ohne Taxis); Energie- und Wasserwirtschaft; Gasversorgung",
+  "industry": "Personenbeförderung im Nahverkehr zu Lande (ohne Taxis); Energie- und Wasserwirtschaft; Gasversorgung; Wasserversorgung; elektrische Energietechnik",
   "key": "stadtwerke-baden-baden",
   "lat": 48.766449,
   "loc_source": "nominatim",
@@ -5920,7 +5996,7 @@
   "meta_description": "Die Stadtwerke Baden-Baden sind ein Eigenbetrieb der Stadt Baden-Baden. Unsere Aufgabe ist die Belieferung mit Strom, Erdgas, Wasser und Wärme. Hinzu kommen der Betrieb der Bäder, die Dienstleistungen im Bereich Telekommunikation, der ÖPNV, die MerkurBergbahn und die Parkgaragen.",
   "meta_title": "Startseite - Stadtwerke Baden-Baden",
   "name": "Stadtwerke Baden-Baden",
-  "reason": "Sektor: Stadtwerke, Energietechnik.",
+  "reason": "Sektor: Stadtwerke, Energie.",
   "refs": {
    "wikidata": [
     "Q15638722"
@@ -6373,6 +6449,36 @@
   "website": "http://www.sws.speyer.de/"
  },
  {
+  "distance_km": 0.5,
+  "first_seen": "2026-11-23",
+  "job_refs": [
+   "12288-5004217104-S"
+  ],
+  "key": "starface",
+  "lat": 49.004504,
+  "loc_source": "osm",
+  "lon": 8.409476,
+  "meta_description": "STARFACE Telefonanlage für digitale Kommunikation. Cloud, Hardware und VM. IP Telefonie für kleine, mittlere und große Unternehmen.",
+  "meta_title": "Telefonanlage für digitale Kommunikation - STARFACE",
+  "name": "Starface GmbH",
+  "reason": "Methodik: Künstliche Intelligenz.",
+  "refs": {
+   "osm": [
+    "node/610908804"
+   ]
+  },
+  "score": 3,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba",
+   "osm"
+  ],
+  "tags": [
+   "Firma"
+  ],
+  "website": "https://starface.com/"
+ },
+ {
   "distance_km": 3.2,
   "first_seen": "2026-09-24",
   "key": "steurer",
@@ -6494,6 +6600,26 @@
    "Energieversorger"
   ],
   "website": "https://www.transnetbw.de/"
+ },
+ {
+  "address": "Heidigstraße 2, 76709 Kronau, Baden",
+  "city": "Kronau, Baden",
+  "distance_km": 28.1,
+  "first_seen": "2026-11-23",
+  "job_refs": [
+   "15053-k40986.412-S"
+  ],
+  "key": "theo-bechtold-fensterfabrik-wintergaerten",
+  "lat": 49.212232506,
+  "loc_source": "ba",
+  "lon": 8.628818034,
+  "name": "Theo Bechtold GmbH + Co. KG Fensterfabrik und Wintergärten",
+  "reason": "Sektor: Batteriespeicher, PV.",
+  "score": 5,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
  },
  {
   "address": "Bahnhofstraße 104, 67105 Schifferstadt",
@@ -6924,35 +7050,6 @@
   "website": "https://www.volumegraphics.com/"
  },
  {
-  "description": "Deutscher Anbieter von Weiterbildungen zu Managementsystemen mit Sitz in Pforzheim",
-  "distance_km": 25.4,
-  "first_seen": "2026-09-24",
-  "industry": "Erziehung und Unterricht",
-  "job_refs": [
-   "10001-1004009269-S"
-  ],
-  "key": "vorest",
-  "lat": 48.890885,
-  "loc_source": "wikidata_hq",
-  "lon": 8.702953,
-  "meta_description": "Die VOREST AG bietet Ihnen Ausbildungen, Weiterbildung, E-Learning Kurse und Fachinformationen rund um das Thema Managementsysteme für ISO Normen &am…",
-  "meta_title": "Ausbildung, Weiterbildung, E-Learning & Fachinformationen - VOREST AG | VOREST AG",
-  "name": "VOREST AG",
-  "reason": "Methodik: KI.",
-  "refs": {
-   "wikidata": [
-    "Q140782396"
-   ]
-  },
-  "score": 2,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba",
-   "wikidata"
-  ],
-  "website": "https://www.vorest-ag.com/"
- },
- {
   "address": "Amalienbadstraße 41, 76227 Karlsruhe",
   "city": "Karlsruhe",
   "distance_km": 4.6,
@@ -7008,11 +7105,13 @@
   "description": "Unternehmensberatung für SAP, ERP und KI in Ettlingen",
   "distance_km": 7.7,
   "first_seen": "2026-11-02",
-  "industry": "Managementberatung; IT-Consulting",
+  "industry": "IT-Consulting; Managementberatung",
   "key": "w-w-consulting",
   "lat": 48.9386,
   "loc_source": "wikidata",
   "lon": 8.4191,
+  "meta_description": "W+W Consulting aus Ettlingen steuert SAP-, S/4HANA- und KI-Projekte im Mittelstand: 100 % Go-Live-Quote, 50+ Projekte. Jetzt Erstgespräch vereinbaren.",
+  "meta_title": "SAP- & KI-Beratung für den Mittelstand | W+W Consulting",
   "name": "W+W Consulting GmbH",
   "reason": "Methodik: KI.",
   "refs": {
