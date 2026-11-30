@@ -2371,5 +2371,283 @@
    }
   ],
   "timestamp": "2026-11-23T04:23:55+00:00"
+ },
+ {
+  "companies": 277,
+  "jobs": 132,
+  "new_companies": [
+   {
+    "key": "arboro",
+    "name": "arboro",
+    "score": 2
+   },
+   {
+    "key": "bearingpoint",
+    "name": "BearingPoint  GmbH",
+    "score": 4
+   },
+   {
+    "key": "bellmer",
+    "name": "Bellmer GmbH",
+    "score": 2
+   },
+   {
+    "key": "conet",
+    "name": "Conet",
+    "score": 2
+   },
+   {
+    "key": "enseling-technologies",
+    "name": "Enseling Technologies",
+    "score": 3
+   },
+   {
+    "key": "gemeinde-oftersheim",
+    "name": "Gemeinde Oftersheim",
+    "score": 3
+   },
+   {
+    "key": "homeandsmart",
+    "name": "homeandsmart GmbH",
+    "score": 4
+   },
+   {
+    "key": "ig-metall",
+    "name": "IG Metall",
+    "score": 2
+   },
+   {
+    "key": "sotec",
+    "name": "SOTEC GmbH & Co KG",
+    "score": 3
+   },
+   {
+    "key": "stadtw-heidelb-energie",
+    "name": "Stadtw. Heidelb. Energie GmbH",
+    "score": 4
+   }
+  ],
+  "new_jobs": [
+   {
+    "company": "Stadtw. Heidelb. Energie GmbH",
+    "refnr": "10000-1208828541-S",
+    "title": "SAP Inhouse Consultant (m/w/i) 🔅Schwerpunkt SAP IS-U und S/4 Utilities 🔅"
+   },
+   {
+    "company": "Stadtw. Heidelb. Energie GmbH",
+    "refnr": "10000-1208828602-S",
+    "title": "Bezirksleiter Verteilnetzbetrieb und Instandhaltung Gas und Trinkwasser (m/w/i)"
+   },
+   {
+    "company": "IONOS SE",
+    "refnr": "10001-1003543627-S",
+    "title": "Product Manager AI App & Sitebuilder (w/m/d) / 1579"
+   },
+   {
+    "company": "IONOS SE",
+    "refnr": "10001-1003612530-S",
+    "title": "AI Sales Strategy Manager (w/m/d)"
+   },
+   {
+    "company": "BearingPoint  GmbH",
+    "refnr": "10001-1004053913-S",
+    "title": "(Senior) Manager Data & IT Energiewirtschaft (m/w/d)"
+   },
+   {
+    "company": "BearingPoint  GmbH",
+    "refnr": "10001-1004058246-S",
+    "title": "Data Engineer / Data Architect (m/w/d)"
+   },
+   {
+    "company": "IONOS SE",
+    "refnr": "10001-1004064765-S",
+    "title": "Cyber Security Engineer (w/m/d) Infrastructure & AI Platform Security"
+   },
+   {
+    "company": "PTA GmbH",
+    "refnr": "10001-1004076906-S",
+    "title": "Data Engineer (m/w/d) Data Platforms & AI"
+   },
+   {
+    "company": "SOTEC GmbH & Co KG",
+    "refnr": "10001-1004081736-S",
+    "title": "Software Entwickler (m/w/d) - AI, Robotics & Google Cloud"
+   },
+   {
+    "company": "Gemeinde Oftersheim",
+    "refnr": "11858-SDE-136461-STA-S",
+    "title": "Sachbearbeitung für den Bereich „Bauverwaltung und Klimaschutz“ (m/w/d)"
+   },
+   {
+    "company": "IG Metall",
+    "refnr": "12811-2385654-S",
+    "title": "Organizer für strategische Erschließung der IT- und KI-Cluster (m/w/d),Heidelberg,Neckarsulm"
+   },
+   {
+    "company": "HMS Analytical Software",
+    "refnr": "13644-315003-S",
+    "title": "Softwareentwickler / Data Engineer DevOps (m/w/d)"
+   },
+   {
+    "company": "HMS Analytical Software",
+    "refnr": "13644-315007-S",
+    "title": "AI Engineer / Data Scientist (m/w/d) – Machine Learning & Generative AI"
+   },
+   {
+    "company": "HMS Analytical Software",
+    "refnr": "13644-315008-S",
+    "title": "Data Engineer (m/w/d) – Data Platforms & Data Pipelines"
+   },
+   {
+    "company": "Nesto Software",
+    "refnr": "13644-315173-S",
+    "title": "Senior Data Scientist für Demand Forecasting und Workforce Analytics (m/w/d)"
+   },
+   {
+    "company": "Robert Bosch GmbH",
+    "refnr": "15986-REF301912T-febeb07-S",
+    "title": "Praktikum Simulationsgestützte Analyse und Optimierung der Regelung von Wärmepumpensystemen"
+   },
+   {
+    "company": "Robert Bosch GmbH",
+    "refnr": "15986-REF301959J-f477994-S",
+    "title": "Pflichtpraktikum Simulation & Digitaler Zwilling in der Fertigung – Elektrifizierte Antriebssysteme"
+   },
+   {
+    "company": "Bellmer GmbH",
+    "refnr": "17338-715d8e4284b8439aaf-S",
+    "title": "Mitarbeiter Digitalisierung & KI (m/w/d) - Hybrid"
+   }
+  ],
+  "removed_companies": [
+   {
+    "key": "8com",
+    "name": "8com GmbH & Co. KG",
+    "score": 2
+   },
+   {
+    "key": "ang",
+    "name": "ANG GmbH",
+    "score": 2
+   },
+   {
+    "key": "brc-solar",
+    "name": "BRC Solar GmbH",
+    "score": 3
+   },
+   {
+    "key": "e-on-home-deutschland",
+    "name": "E.ON Home Deutschland GmbH",
+    "score": 2
+   },
+   {
+    "key": "engenious",
+    "name": "engenious GmbH",
+    "score": 5
+   },
+   {
+    "key": "itmx",
+    "name": "itmX GmbH",
+    "score": 4
+   },
+   {
+    "key": "rheinland-pfaelzische-techn-univers-kaiserslautern-landau-standort-landau",
+    "name": "Rheinland-Pfälzische Techn. Univers. Kaiserslautern-Landau Standort Landau",
+    "score": 2
+   },
+   {
+    "key": "siemens",
+    "name": "Siemens AG",
+    "score": 3
+   },
+   {
+    "key": "siemens-energy-global",
+    "name": "Siemens Energy Global GmbH & Co. KG",
+    "score": 4
+   },
+   {
+    "key": "wibu-systems",
+    "name": "Wibu Systems",
+    "score": 3
+   }
+  ],
+  "removed_jobs": [
+   {
+    "company": "engenious GmbH",
+    "refnr": "10001-1003523811-S",
+    "title": "AI / Machine Learning Engineer – LLM, RAG & NLP (m/w/d)"
+   },
+   {
+    "company": "8com GmbH & Co. KG",
+    "refnr": "10001-1003638664-S",
+    "title": "Cyber Security Automation & AI Engineer (m/w/d)"
+   },
+   {
+    "company": "BRC Solar GmbH",
+    "refnr": "10001-1003660319-S",
+    "title": "Werkstudent / Praxissemester (m/w/d) - CRM & Business Development Solarbranche"
+   },
+   {
+    "company": "IONOS SE",
+    "refnr": "10001-1003934037-S",
+    "title": "Cloud Quality Engineer – Cloud Automation & AI-Augmented Testing (w/m/d) / 1663"
+   },
+   {
+    "company": "Rheinland-Pfälzische Techn. Univers. Kaiserslautern-Landau Standort Landau",
+    "refnr": "10001-1003967731-S",
+    "title": "Research Associate/PhD Student – Social Media and Conspiracy Theories"
+   },
+   {
+    "company": "ANG GmbH",
+    "refnr": "10001-1004047973-S",
+    "title": "KI-Prozessberater (m/w/d)"
+   },
+   {
+    "company": "EXXETA AG",
+    "refnr": "12336-a26f1192j0456072-S",
+    "title": "Data Engineer Celonis (all genders)"
+   },
+   {
+    "company": "Siemens AG",
+    "refnr": "12465-1654131-1-S",
+    "title": "Werkstudent (w/m/d) AI Automation"
+   },
+   {
+    "company": "Siemens AG",
+    "refnr": "12465-1656073-1-S",
+    "title": "Masterarbeit: AI in Manufacturing"
+   },
+   {
+    "company": "dmTECH GmbH",
+    "refnr": "12787-270196071026-S",
+    "title": "Senior Machine Learning Engineer - Computer Vision (w/m/d)"
+   },
+   {
+    "company": "E.ON Home Deutschland GmbH",
+    "refnr": "13635-1bebd893_JB5283918-S",
+    "title": "Product Owner Plattform & KI-Integration (m/w/d)"
+   },
+   {
+    "company": "Nesto Software",
+    "refnr": "13644-314332-S",
+    "title": "Junior Data Scientist für automatische Dienstplanung (m/w/d)"
+   },
+   {
+    "company": "WIBU-SYSTEMS AG",
+    "refnr": "14225-775bb06903c140a8-S",
+    "title": "Sicherheitsingenieur - KI (m/w/d)"
+   },
+   {
+    "company": "itmX GmbH",
+    "refnr": "14225-8520b975f2657d81-S",
+    "title": "Data Scientist - IT-Architekt (m/w/d)"
+   },
+   {
+    "company": "Siemens Energy Global GmbH & Co. KG",
+    "refnr": "15170-470192085-S",
+    "title": "Senior Sales Decarbonization - Control Solutions (m/w/d)"
+   }
+  ],
+  "timestamp": "2026-11-30T04:24:34+00:00"
  }
 ]

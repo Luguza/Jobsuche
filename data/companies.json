@@ -48,38 +48,6 @@
   "website": "https://www.3imedia.de/"
  },
  {
-  "address": "Europastraße 32, 67433 Neustadt an der Weinstraße",
-  "city": "Neustadt an der Weinstraße",
-  "distance_km": 41.2,
-  "first_seen": "2026-09-24",
-  "job_refs": [
-   "10001-1003638664-S"
-  ],
-  "key": "8com",
-  "lat": 49.339484,
-  "loc_source": "osm",
-  "lon": 8.153432,
-  "meta_description": "8COM schützt Unternehmen und Behörden vor Cyber Angriffen und Hacker Attacken.",
-  "meta_title": "Cyber Security für Unternehmen und Behörden",
-  "name": "8com GmbH & Co. KG",
-  "reason": "Methodik: AI.",
-  "refs": {
-   "osm": [
-    "way/846549732"
-   ]
-  },
-  "score": 2,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba",
-   "osm"
-  ],
-  "tags": [
-   "IT"
-  ],
-  "website": "https://www.8com.de/cyber-defense-center"
- },
- {
   "description": "deutsches Bildungsunternehmen im Bereich KI-Weiterbildung (gegründet 2023)",
   "distance_km": 33.0,
   "first_seen": "2026-09-24",
@@ -533,26 +501,6 @@
   "website": "https://www.andrena.de/"
  },
  {
-  "address": "76131 Karlsruhe, Baden",
-  "city": "Karlsruhe, Baden",
-  "distance_km": 0.8,
-  "first_seen": "2026-11-23",
-  "job_refs": [
-   "10001-1004047973-S"
-  ],
-  "key": "ang",
-  "lat": 49.006995512,
-  "loc_source": "ba",
-  "lon": 8.413987327,
-  "name": "ANG GmbH",
-  "reason": "Methodik: KI.",
-  "score": 2,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba"
-  ]
- },
- {
   "description": "Karlsruher Unternehmen",
   "distance_km": 1.1,
   "first_seen": "2026-09-24",
@@ -600,6 +548,31 @@
    "wikidata"
   ],
   "website": "https://apollon.de/"
+ },
+ {
+  "description": "Agentur für E-Commerce und Online-Marketing mit Sitz in Schwaigern",
+  "distance_km": 49.3,
+  "first_seen": "2026-11-30",
+  "industry": "Online-Marketing; elektronischer Handel",
+  "key": "arboro",
+  "lat": 49.133333,
+  "loc_source": "wikidata_hq",
+  "lon": 9.05,
+  "meta_description": "Ihr Shop läuft, wird aber zu selten gefunden? Technik, SEO/GEO und Google Ads aus einem festen Team – damit Ihr Shop stabil, sichtbar und KI-ready ist.",
+  "meta_title": "Shopware & Shopify Agentur für Technik, SEO & Ads | arboro",
+  "name": "arboro",
+  "reason": "Methodik: KI.",
+  "refs": {
+   "wikidata": [
+    "Q142258096"
+   ]
+  },
+  "score": 2,
+  "score_method": "stichwörter",
+  "sources": [
+   "wikidata"
+  ],
+  "website": "https://www.arboro.de/"
  },
  {
   "description": "company in Sankt Leon-Rot, Germany",
@@ -701,6 +674,27 @@
   "website": "https://www.balcke-duerr.com/"
  },
  {
+  "address": "Altrottstraße 31, 69190 Walldorf, Baden",
+  "city": "Walldorf, Baden",
+  "distance_km": 36.7,
+  "first_seen": "2026-11-30",
+  "job_refs": [
+   "10001-1004053913-S",
+   "10001-1004058246-S"
+  ],
+  "key": "bearingpoint",
+  "lat": 49.29495310000004,
+  "loc_source": "ba",
+  "lon": 8.648364522000065,
+  "name": "BearingPoint  GmbH",
+  "reason": "Methodik: Data Engineer, Data; Sektor: Energiewirtschaft.",
+  "score": 4,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
+ },
+ {
   "address": "Heidigstraße 11, 76709 Kronau",
   "city": "Kronau",
   "distance_km": 28.1,
@@ -742,6 +736,26 @@
   "name": "Bechtle AG",
   "reason": "Methodik: KI, Data Science, Data, Wirtschaftsinformatik.",
   "score": 5,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
+ },
+ {
+  "address": "Hauptstrasse 37, 75210 Keltern",
+  "city": "Keltern",
+  "distance_km": 16.9,
+  "first_seen": "2026-11-30",
+  "job_refs": [
+   "17338-715d8e4284b8439aaf-S"
+  ],
+  "key": "bellmer",
+  "lat": 48.8872694,
+  "loc_source": "ba",
+  "lon": 8.5468267,
+  "name": "Bellmer GmbH",
+  "reason": "Methodik: KI.",
+  "score": 2,
   "score_method": "stichwörter",
   "sources": [
    "ba"
@@ -830,26 +844,6 @@
    "IT"
   ],
   "website": "https://www.brandmauer.de/"
- },
- {
-  "address": "Gehrnstr. 7, 76275 Ettlingen",
-  "city": "Ettlingen",
-  "distance_km": 6.6,
-  "first_seen": "2026-11-02",
-  "job_refs": [
-   "10001-1003660319-S"
-  ],
-  "key": "brc-solar",
-  "lat": 48.948525,
-  "loc_source": "ba",
-  "lon": 8.389962,
-  "name": "BRC Solar GmbH",
-  "reason": "Sektor: Solar.",
-  "score": 3,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba"
-  ]
  },
  {
   "address": "Rüppurrer Straße 4, 76137 Karlsruhe",
@@ -967,6 +961,34 @@
    "Firma"
   ],
   "website": "http://www.conemis.com/"
+ },
+ {
+  "address": "Zur Gießerei 24, 76227 Karlsruhe",
+  "city": "Karlsruhe",
+  "distance_km": 4.7,
+  "first_seen": "2026-11-30",
+  "key": "conet",
+  "lat": 49.0002,
+  "loc_source": "osm",
+  "lon": 8.467342,
+  "meta_description": "conet bietet Consulting, CX, Data Intelligence, Managed Services, SAP und Softwareentwicklung für Ihre digitale Transformation.",
+  "meta_title": "IT-Beratung & IT Services für Ihre Zukunft | conet",
+  "name": "Conet",
+  "reason": "Methodik: Data, Softwareentwicklung.",
+  "refs": {
+   "osm": [
+    "node/5230110411"
+   ]
+  },
+  "score": 2,
+  "score_method": "stichwörter",
+  "sources": [
+   "osm"
+  ],
+  "tags": [
+   "Firma"
+  ],
+  "website": "https://www.conet.de/"
  },
  {
   "address": "Im Pfirsichgarten 13, 76870 Kandel, Pfalz",
@@ -1267,7 +1289,6 @@
   "distance_km": 3.9,
   "first_seen": "2026-09-24",
   "job_refs": [
-   "12787-270196071026-S",
    "12787-270258250926-S",
    "12787-270916290926-S",
    "12787-271164161126-S",
@@ -1280,13 +1301,13 @@
   "loc_source": "osm",
   "lon": 8.456892,
   "name": "dmTECH GmbH",
-  "reason": "Methodik: Machine Learning, AI, Computer Vision, Software.",
+  "reason": "Methodik: AI, Software.",
   "refs": {
    "osm": [
     "node/6848347046"
    ]
   },
-  "score": 5,
+  "score": 3,
   "score_method": "stichwörter",
   "sources": [
    "ba",
@@ -1350,26 +1371,6 @@
    "Firma"
   ],
   "website": "https://e-flox.de/"
- },
- {
-  "address": "69126 Heidelberg, Neckar",
-  "city": "Heidelberg, Neckar",
-  "distance_km": 45.8,
-  "first_seen": "2026-11-02",
-  "job_refs": [
-   "13635-1bebd893_JB5283918-S"
-  ],
-  "key": "e-on-home-deutschland",
-  "lat": 49.3745237,
-  "loc_source": "ba",
-  "lon": 8.6882865,
-  "name": "E.ON Home Deutschland GmbH",
-  "reason": "Methodik: KI.",
-  "score": 2,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba"
-  ]
  },
  {
   "address": "Haid-und-Neu-Straße 7, 76131 Karlsruhe",
@@ -1556,7 +1557,7 @@
   "description": "deutsches Energieversorgungsunternehmen",
   "distance_km": 2.5,
   "first_seen": "2026-09-27",
-  "industry": "Energieversorgung; Energieindustrie",
+  "industry": "Energieindustrie; Energieversorgung",
   "key": "enbw-energie-baden-wuerttemberg",
   "lat": 49.006311,
   "loc_source": "seed",
@@ -1717,24 +1718,29 @@
   "website": "https://www.enerix.de/photovoltaik/rhein-neckar/"
  },
  {
-  "address": "Julia-Lanz-Str. 1, 68782 Brühl, Baden",
-  "city": "Brühl, Baden",
-  "distance_km": 45.7,
-  "first_seen": "2026-09-24",
-  "job_refs": [
-   "10001-1003523811-S"
-  ],
-  "key": "engenious",
-  "lat": 49.408578,
-  "loc_source": "ba",
-  "lon": 8.534583,
-  "name": "engenious GmbH",
-  "reason": "Methodik: Machine Learning, AI, LLM.",
-  "score": 5,
+  "description": "deutsches Unternehmen für Industrie- und Prozessdaten-Software mit Sitz in Karlsruhe",
+  "distance_km": 1.1,
+  "first_seen": "2026-11-30",
+  "industry": "Softwareentwicklung",
+  "key": "enseling-technologies",
+  "lat": 49.016667,
+  "loc_source": "wikidata_hq",
+  "lon": 8.4,
+  "meta_description": "Enseling Technologies entwickelt Arkham: Software, die Prüf- und Messberichte aus Laboren und der Oberflächentechnik ausliest und Messwerte übersichtlich zeigt. Kostenlos für Labore, Institute, Berater und Betriebe.",
+  "meta_title": "Enseling Technologies – Enseling | Daten für Fabriken · Arkham",
+  "name": "Enseling Technologies",
+  "reason": "Methodik: Daten, Institute, Softwareentwicklung.",
+  "refs": {
+   "wikidata": [
+    "Q142332952"
+   ]
+  },
+  "score": 3,
   "score_method": "stichwörter",
   "sources": [
-   "ba"
-  ]
+   "wikidata"
+  ],
+  "website": "https://enselingtech.com/"
  },
  {
   "distance_km": 44.8,
@@ -1872,7 +1878,6 @@
    "12336-a26f1192j0456062-S",
    "12336-a26f1192j0456063-S",
    "12336-a26f1192j0456070-S",
-   "12336-a26f1192j0456072-S",
    "12336-a26f1192j0456073-S",
    "12336-a26f1192j0456359-S"
   ],
@@ -1883,7 +1888,7 @@
   "meta_description": "AI first. Everything else follows. We develop and operate intelligent systems using data and AI. From strategy to scaling. For successful organisations.",
   "meta_title": "AI‑first Tech & Consulting von Strategie bis Skalierung | Exxeta",
   "name": "Exxeta AG",
-  "reason": "Methodik: AI, Data Engineer, data.",
+  "reason": "Methodik: AI, data.",
   "refs": {
    "osm": [
     "node/4852093881"
@@ -1892,7 +1897,7 @@
     "Q140290468"
    ]
   },
-  "score": 5,
+  "score": 3,
   "score_method": "stichwörter",
   "sources": [
    "ba",
@@ -2224,6 +2229,26 @@
    "IT"
   ],
   "website": "https://www.gdi.de/"
+ },
+ {
+  "address": "68723 Oftersheim",
+  "city": "Oftersheim",
+  "distance_km": 41.8,
+  "first_seen": "2026-11-30",
+  "job_refs": [
+   "11858-SDE-136461-STA-S"
+  ],
+  "key": "gemeinde-oftersheim",
+  "lat": 49.3616281,
+  "loc_source": "ba",
+  "lon": 8.5932149,
+  "name": "Gemeinde Oftersheim",
+  "reason": "Sektor: Klimaschutz.",
+  "score": 3,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
  },
  {
   "description": "municipal utility company in Herxheim, Germany",
@@ -2705,7 +2730,10 @@
   "distance_km": 48.1,
   "first_seen": "2026-09-24",
   "job_refs": [
-   "13644-296843-S"
+   "13644-296843-S",
+   "13644-315003-S",
+   "13644-315007-S",
+   "13644-315008-S"
   ],
   "key": "hms-analytical-software",
   "lat": 49.40407,
@@ -2714,7 +2742,7 @@
   "meta_description": "Ihr Full-Service-Partner für Data-Science- und Softwarelösungen, von der Konzeption bis zur Operationalisierung: Starten Sie jetzt mit uns durch!",
   "meta_title": "Datenanalyse und GenAI für Unternehmen: HMS Analytical Software",
   "name": "HMS Analytical Software",
-  "reason": "Methodik: Data-Science, Datenanalyse, Data, Physiker, Software.",
+  "reason": "Methodik: Machine Learning, AI, Data Engineer, Data-Science, Datenanalyse, Data, Physiker, Software.",
   "refs": {
    "osm": [
     "node/7278441831"
@@ -2758,6 +2786,30 @@
   "website": "https://www.hofmann-energien.de/"
  },
  {
+  "description": "Betreiber des Test- und Ratgeberportals homeandsmart.de mit Sitz in Karlsruhe",
+  "distance_km": 1.1,
+  "first_seen": "2026-11-30",
+  "key": "homeandsmart",
+  "lat": 49.016667,
+  "loc_source": "wikidata_hq",
+  "lon": 8.4,
+  "meta_description": "homeandsmart.de - Deutschlands fÃ¼hrendes Verbraucherportal zu den Themen Smart Home, Photovoltaik, Balkonkraftwerke und E-MobilitÃ¤t",
+  "meta_title": "home&smart | Portal fÃ¼r Smart Home, Photovoltaik & E-MobilitÃ¤t",
+  "name": "homeandsmart GmbH",
+  "reason": "Sektor: Photovoltaik, E-MobilitÃ.",
+  "refs": {
+   "wikidata": [
+    "Q142319638"
+   ]
+  },
+  "score": 4,
+  "score_method": "stichwörter",
+  "sources": [
+   "wikidata"
+  ],
+  "website": "https://www.homeandsmart.de/"
+ },
+ {
   "address": "Karlsruher Straße 88, 76139 Karlsruhe",
   "city": "Karlsruhe",
   "distance_km": 3.8,
@@ -2789,7 +2841,7 @@
   "description": "Deutsches Unternehmen, das quantenphysikbasierte Simulationssoftware für Spektroskopie und NMR-Analytik entwickelt.",
   "distance_km": 1.1,
   "first_seen": "2026-09-24",
-  "industry": "Kernspinresonanzspektroskopie; Quantenmechanik",
+  "industry": "Quantenmechanik; Kernspinresonanzspektroskopie",
   "key": "hqs-quantum-simulations",
   "lat": 49.016667,
   "loc_source": "wikidata_hq",
@@ -2969,6 +3021,26 @@
    "Forschungseinrichtung"
   ],
   "website": "https://www.ifeu.de/"
+ },
+ {
+  "address": "Friedrich-Ebert-Anlage 24, 69117 Heidelberg, Neckar",
+  "city": "Heidelberg, Neckar",
+  "distance_km": 49.5,
+  "first_seen": "2026-11-30",
+  "job_refs": [
+   "12811-2385654-S"
+  ],
+  "key": "ig-metall",
+  "lat": 49.4081402,
+  "loc_source": "ba",
+  "lon": 8.6982411,
+  "name": "IG Metall",
+  "reason": "Methodik: KI.",
+  "score": 2,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
  },
  {
   "address": "Greschbachstraße 3, 76229 Karlsruhe",
@@ -3356,7 +3428,9 @@
   "distance_km": 1.6,
   "first_seen": "2026-09-24",
   "job_refs": [
-   "10001-1003934037-S"
+   "10001-1003543627-S",
+   "10001-1003612530-S",
+   "10001-1004064765-S"
   ],
   "key": "ionos",
   "lat": 48.992353,
@@ -3438,26 +3512,6 @@
    "IT"
   ],
   "website": "https://www.itvt.de/"
- },
- {
-  "address": "Im Ludlein 6, 75181 Pforzheim",
-  "city": "Pforzheim",
-  "distance_km": 27.2,
-  "first_seen": "2026-11-02",
-  "job_refs": [
-   "14225-8520b975f2657d81-S"
-  ],
-  "key": "itmx",
-  "lat": 48.914991,
-  "loc_source": "ba",
-  "lon": 8.747694,
-  "name": "itmX GmbH",
-  "reason": "Methodik: Data Scientist, Data.",
-  "score": 4,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba"
-  ]
  },
  {
   "description": "deutscher Hersteller von Montagesystemen für Photovoltaik-Anlagen",
@@ -4469,14 +4523,14 @@
   "distance_km": 1.2,
   "first_seen": "2026-11-23",
   "job_refs": [
-   "13644-314332-S"
+   "13644-315173-S"
   ],
   "key": "nesto-software",
   "lat": 49.0130301,
   "loc_source": "ba",
   "lon": 8.3905711,
   "name": "Nesto Software",
-  "reason": "Methodik: Data Scientist, Data, Software.",
+  "reason": "Methodik: Data Scientist, Analytics, Data, Software, Forecasting.",
   "score": 5,
   "score_method": "stichwörter",
   "sources": [
@@ -5015,6 +5069,7 @@
   "job_refs": [
    "10001-1003349792-S",
    "10001-1003987649-S",
+   "10001-1004076906-S",
    "13644-313865-S"
   ],
   "key": "pta",
@@ -5022,8 +5077,8 @@
   "loc_source": "ba",
   "lon": 8.4139873,
   "name": "PTA GmbH",
-  "reason": "Methodik: KI, LLM.",
-  "score": 4,
+  "reason": "Methodik: KI, LLM, Data Engineer, Data.",
+  "score": 5,
   "score_method": "stichwörter",
   "sources": [
    "ba"
@@ -5299,26 +5354,6 @@
   "website": "https://rewirenow.com/"
  },
  {
-  "address": "Fortstr. 7, 76829 Landau in der Pfalz",
-  "city": "Landau in der Pfalz",
-  "distance_km": 30.8,
-  "first_seen": "2026-11-09",
-  "job_refs": [
-   "10001-1003967731-S"
-  ],
-  "key": "rheinland-pfaelzische-techn-univers-kaiserslautern-landau-standort-landau",
-  "lat": 49.2041605,
-  "loc_source": "ba",
-  "lon": 8.106811,
-  "name": "Rheinland-Pfälzische Techn. Univers. Kaiserslautern-Landau Standort Landau",
-  "reason": "Methodik: PhD, Research.",
-  "score": 2,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba"
-  ]
- },
- {
   "distance_km": 5.3,
   "first_seen": "2026-09-24",
   "job_refs": [
@@ -5343,7 +5378,9 @@
    "15986-REF299637E-ca13d94-S",
    "15986-REF300261C-e4c2220-S",
    "15986-REF300765L-5c6af0b-S",
-   "15986-REF300767N-ed96179-S"
+   "15986-REF300767N-ed96179-S",
+   "15986-REF301912T-febeb07-S",
+   "15986-REF301959J-f477994-S"
   ],
   "key": "robert-bosch",
   "lat": 49.018267,
@@ -5712,47 +5749,6 @@
   "website": "https://www.shcom.de/"
  },
  {
-  "address": "76131 Karlsruhe, Baden",
-  "city": "Karlsruhe, Baden",
-  "distance_km": 2.4,
-  "first_seen": "2026-11-23",
-  "job_refs": [
-   "12465-1654131-1-S",
-   "12465-1656073-1-S"
-  ],
-  "key": "siemens",
-  "lat": 49.0238672,
-  "loc_source": "ba",
-  "lon": 8.4248419,
-  "name": "Siemens AG",
-  "reason": "Methodik: AI, Masterarbeit.",
-  "score": 3,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba"
-  ]
- },
- {
-  "address": "76187 Karlsruhe, Baden",
-  "city": "Karlsruhe, Baden",
-  "distance_km": 5.7,
-  "first_seen": "2026-09-24",
-  "job_refs": [
-   "15170-470192085-S"
-  ],
-  "key": "siemens-energy-global",
-  "lat": 49.0371748,
-  "loc_source": "ba",
-  "lon": 8.340292,
-  "name": "Siemens Energy Global GmbH & Co. KG",
-  "reason": "Sektor: Decarbonization, Energy.",
-  "score": 4,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba"
-  ]
- },
- {
   "address": "Speyerer Straße 4, 69115 Heidelberg",
   "city": "Heidelberg",
   "description": "Unternehmen für Software und IT",
@@ -5877,6 +5873,26 @@
   ]
  },
  {
+  "address": "Calwer Str. 11, 75395 Ostelsheim",
+  "city": "Ostelsheim",
+  "distance_km": 45.2,
+  "first_seen": "2026-11-30",
+  "job_refs": [
+   "10001-1004081736-S"
+  ],
+  "key": "sotec",
+  "lat": 48.7272964,
+  "loc_source": "ba",
+  "lon": 8.8502125,
+  "name": "SOTEC GmbH & Co KG",
+  "reason": "Methodik: AI, Software.",
+  "score": 3,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
+ },
+ {
   "distance_km": 48.6,
   "first_seen": "2026-09-24",
   "key": "sovanta",
@@ -5927,6 +5943,27 @@
    "IT"
   ],
   "website": "https://spruck-it.de/"
+ },
+ {
+  "address": "Heidelberg, Neckar",
+  "city": "Heidelberg, Neckar",
+  "distance_km": 48.6,
+  "first_seen": "2026-11-30",
+  "job_refs": [
+   "10000-1208828541-S",
+   "10000-1208828602-S"
+  ],
+  "key": "stadtw-heidelb-energie",
+  "lat": 49.4041928,
+  "loc_source": "ba",
+  "lon": 8.6830999,
+  "name": "Stadtw. Heidelb. Energie GmbH",
+  "reason": "Sektor: Utilities, Energie.",
+  "score": 4,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
  },
  {
   "address": "Landauer Straße 23, 76887 Bad Bergzabern",
@@ -5988,7 +6025,7 @@
   "description": "kommunales Unternehmen der Stadt Baden-Baden",
   "distance_km": 29.7,
   "first_seen": "2026-09-27",
-  "industry": "Personenbeförderung im Nahverkehr zu Lande (ohne Taxis); Energie- und Wasserwirtschaft; Gasversorgung; Wasserversorgung; elektrische Energietechnik",
+  "industry": "Gasversorgung; Personenbeförderung im Nahverkehr zu Lande (ohne Taxis); Energie- und Wasserwirtschaft; elektrische Energietechnik; Wasserversorgung",
   "key": "stadtwerke-baden-baden",
   "lat": 48.766449,
   "loc_source": "nominatim",
@@ -7105,7 +7142,7 @@
   "description": "Unternehmensberatung für SAP, ERP und KI in Ettlingen",
   "distance_km": 7.7,
   "first_seen": "2026-11-02",
-  "industry": "IT-Consulting; Managementberatung",
+  "industry": "Managementberatung; IT-Consulting",
   "key": "w-w-consulting",
   "lat": 48.9386,
   "loc_source": "wikidata",
@@ -7169,45 +7206,6 @@
   "sources": [
    "ba"
   ]
- },
- {
-  "address": "Rüppurrer Straße 52-54, 76137 Karlsruhe",
-  "city": "Karlsruhe",
-  "description": "German software company",
-  "distance_km": 0.8,
-  "first_seen": "2026-11-02",
-  "industry": "Softwareindustrie",
-  "job_refs": [
-   "14225-775bb06903c140a8-S"
-  ],
-  "key": "wibu-systems",
-  "lat": 49.000285,
-  "loc_source": "osm",
-  "lon": 8.409469,
-  "meta_title": "Wibu-Systems | Software Protection, Software Licensing, Access Protection, Document Protection - Wibu-Systems",
-  "name": "Wibu Systems",
-  "reason": "Methodik: KI, Softwareindustrie.",
-  "refs": {
-   "osm": [
-    "node/12093689620",
-    "node/9355158259"
-   ],
-   "wikidata": [
-    "Q105882285"
-   ]
-  },
-  "score": 3,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba",
-   "osm",
-   "wikidata"
-  ],
-  "tags": [
-   "Firma",
-   "software"
-  ],
-  "website": "https://www.wibu.com/"
  },
  {
   "address": "Heinrich-Lanz-Straße 5, 68723 Plankstadt",

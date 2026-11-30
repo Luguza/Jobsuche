@@ -204,6 +204,62 @@
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208373025-S"
  },
  {
+  "city": "Heidelberg, Neckar",
+  "company": "Stadtw. Heidelb. Energie GmbH",
+  "company_key": "stadtw-heidelb-energie",
+  "contract": "unbefristet",
+  "distance_km": 48.6,
+  "first_published": "2026-11-27",
+  "first_seen": "2026-11-30",
+  "homeoffice": false,
+  "hours": [
+   "Vollzeit"
+  ],
+  "lat": 49.4041928,
+  "lon": 8.6830999,
+  "occupation": "Informatiker/in",
+  "offer_type": "ARBEIT",
+  "plz": null,
+  "published": "2026-11-27",
+  "refnr": "10000-1208828541-S",
+  "salary_from": null,
+  "salary_to": null,
+  "search_terms": [
+   "Energiewende"
+  ],
+  "street": "",
+  "title": "SAP Inhouse Consultant (m/w/i) 🔅Schwerpunkt SAP IS-U und S/4 Utilities 🔅",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208828541-S"
+ },
+ {
+  "city": "Heidelberg, Neckar",
+  "company": "Stadtw. Heidelb. Energie GmbH",
+  "company_key": "stadtw-heidelb-energie",
+  "contract": "unbefristet",
+  "distance_km": 48.6,
+  "first_published": "2026-11-27",
+  "first_seen": "2026-11-30",
+  "homeoffice": false,
+  "hours": [
+   "Vollzeit"
+  ],
+  "lat": 49.4041928,
+  "lon": 8.6830999,
+  "occupation": "Netzmeister/in/Bachelor Professional für Verteilnetze",
+  "offer_type": "ARBEIT",
+  "plz": null,
+  "published": "2026-11-27",
+  "refnr": "10000-1208828602-S",
+  "salary_from": null,
+  "salary_to": null,
+  "search_terms": [
+   "Energiewende"
+  ],
+  "street": "",
+  "title": "Bezirksleiter Verteilnetzbetrieb und Instandhaltung Gas und Trinkwasser (m/w/i)",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208828602-S"
+ },
+ {
   "city": "Neuenbürg, Württemberg",
   "company": "1Komma5 Grad GmbH",
   "company_key": "1komma5-grad",
@@ -458,94 +514,60 @@
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003523801-S"
  },
  {
-  "city": "Brühl, Baden",
-  "company": "engenious GmbH",
-  "company_key": "engenious",
+  "city": "Karlsruhe, Baden",
+  "company": "IONOS SE",
+  "company_key": "ionos",
   "contract": "unbefristet",
-  "distance_km": 45.7,
-  "first_published": "2026-08-11",
-  "first_seen": "2026-09-24",
-  "homeoffice": true,
-  "hours": [
-   "Vollzeit"
-  ],
-  "lat": 49.408578,
-  "lon": 8.534583,
-  "occupation": "KI-Engineer",
-  "offer_type": "ARBEIT",
-  "plz": "68782",
-  "published": "2026-08-12",
-  "refnr": "10001-1003523811-S",
-  "salary_from": 58000.0,
-  "salary_to": 78000.0,
-  "search_terms": [
-   "Machine Learning",
-   "Data Science",
-   "Data Engineer",
-   "Künstliche Intelligenz",
-   "KI"
-  ],
-  "street": "Julia-Lanz-Str. 1",
-  "title": "AI / Machine Learning Engineer – LLM, RAG & NLP (m/w/d)",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003523811-S"
- },
- {
-  "city": "Neustadt an der Weinstraße",
-  "company": "8com GmbH & Co. KG",
-  "company_key": "8com",
-  "contract": "unbefristet",
-  "distance_km": 41.3,
-  "first_published": "2026-09-02",
-  "first_seen": "2026-09-24",
-  "homeoffice": true,
-  "hours": [
-   "Vollzeit"
-  ],
-  "lat": 49.339602,
-  "lon": 8.153478,
-  "occupation": "KI-Engineer",
-  "offer_type": "ARBEIT",
-  "plz": "67433",
-  "published": "2026-11-10",
-  "refnr": "10001-1003638664-S",
-  "salary_from": null,
-  "salary_to": null,
-  "search_terms": [
-   "Künstliche Intelligenz",
-   "KI"
-  ],
-  "street": "Europastr. 32",
-  "title": "Cyber Security Automation & AI Engineer (m/w/d)",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003638664-S"
- },
- {
-  "city": "Ettlingen",
-  "company": "BRC Solar GmbH",
-  "company_key": "brc-solar",
-  "contract": "unbefristet",
-  "distance_km": 6.6,
-  "first_published": "2026-09-07",
-  "first_seen": "2026-11-02",
+  "distance_km": 1.6,
+  "first_published": "2026-08-14",
+  "first_seen": "2026-11-30",
   "homeoffice": null,
   "hours": [
-   "Teilzeit"
+   "Vollzeit"
   ],
-  "lat": 48.948525,
-  "lon": 8.389962,
-  "occupation": "Vertriebsassistent/in",
-  "offer_type": "PRAKTIKUM_TRAINEE",
-  "plz": "76275",
-  "published": "2026-10-27",
-  "refnr": "10001-1003660319-S",
+  "lat": 48.992319,
+  "lon": 8.40294,
+  "occupation": "Produktmanager/in",
+  "offer_type": "ARBEIT",
+  "plz": "76137",
+  "published": "2026-11-24",
+  "refnr": "10001-1003543627-S",
   "salary_from": null,
   "salary_to": null,
   "search_terms": [
-   "Energiewende",
-   "Photovoltaik"
+   "KI"
   ],
-  "street": "Gehrnstr. 7",
-  "title": "Werkstudent / Praxissemester (m/w/d) - CRM & Business Development Solarbranche",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003660319-S"
+  "street": "Hinterm Hauptbahnhof 5",
+  "title": "Product Manager AI App & Sitebuilder (w/m/d) / 1579",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003543627-S"
+ },
+ {
+  "city": "Karlsruhe, Baden",
+  "company": "IONOS SE",
+  "company_key": "ionos",
+  "contract": "unbefristet",
+  "distance_km": 1.6,
+  "first_published": "2026-08-27",
+  "first_seen": "2026-11-30",
+  "homeoffice": null,
+  "hours": [
+   "Vollzeit"
+  ],
+  "lat": 48.992319,
+  "lon": 8.40294,
+  "occupation": "Sales-Manager/in",
+  "offer_type": "ARBEIT",
+  "plz": "76137",
+  "published": "2026-11-24",
+  "refnr": "10001-1003612530-S",
+  "salary_from": null,
+  "salary_to": null,
+  "search_terms": [
+   "KI"
+  ],
+  "street": "Hinterm Hauptbahnhof 5",
+  "title": "AI Sales Strategy Manager (w/m/d)",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003612530-S"
  },
  {
   "city": "Weil der Stadt",
@@ -724,62 +746,6 @@
   "street": "Heimsheimer Str. 651",
   "title": "Data Science Engineer m/w/d",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003926896-S"
- },
- {
-  "city": "Karlsruhe, Baden",
-  "company": "IONOS SE",
-  "company_key": "ionos",
-  "contract": "unbefristet",
-  "distance_km": 1.6,
-  "first_published": "2026-10-29",
-  "first_seen": "2026-11-02",
-  "homeoffice": null,
-  "hours": [
-   "Vollzeit"
-  ],
-  "lat": 48.992319,
-  "lon": 8.40294,
-  "occupation": "Cloud-Architect",
-  "offer_type": "ARBEIT",
-  "plz": "76137",
-  "published": "2026-10-29",
-  "refnr": "10001-1003934037-S",
-  "salary_from": null,
-  "salary_to": null,
-  "search_terms": [
-   "KI"
-  ],
-  "street": "Hinterm Hauptbahnhof 5",
-  "title": "Cloud Quality Engineer – Cloud Automation & AI-Augmented Testing (w/m/d) / 1663",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003934037-S"
- },
- {
-  "city": "Landau in der Pfalz",
-  "company": "Rheinland-Pfälzische Techn. Univers. Kaiserslautern-Landau Standort Landau",
-  "company_key": "rheinland-pfaelzische-techn-univers-kaiserslautern-landau-standort-landau",
-  "contract": "befristet",
-  "distance_km": 30.8,
-  "first_published": "2026-11-05",
-  "first_seen": "2026-11-09",
-  "homeoffice": null,
-  "hours": [
-   "Teilzeit"
-  ],
-  "lat": 49.2041605,
-  "lon": 8.106811,
-  "occupation": "Wissenschaftliche/r Mitarbeiter/in",
-  "offer_type": "ARBEIT",
-  "plz": "76829",
-  "published": "2026-11-05",
-  "refnr": "10001-1003967731-S",
-  "salary_from": null,
-  "salary_to": null,
-  "search_terms": [
-   "Data Science"
-  ],
-  "street": "Fortstr. 7",
-  "title": "Research Associate/PhD Student – Social Media and Conspiracy Theories",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003967731-S"
  },
  {
   "city": "Karlsruhe, Baden",
@@ -1016,49 +982,189 @@
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004039398-S"
  },
  {
-  "city": "Karlsruhe, Baden",
-  "company": "ANG GmbH",
-  "company_key": "ang",
+  "city": "Walldorf, Baden",
+  "company": "BearingPoint  GmbH",
+  "company_key": "bearingpoint",
   "contract": "unbefristet",
-  "distance_km": 0.8,
-  "first_published": "2026-11-20",
-  "first_seen": "2026-11-23",
+  "distance_km": 36.7,
+  "first_published": "2026-11-23",
+  "first_seen": "2026-11-30",
+  "homeoffice": true,
+  "hours": [
+   "Vollzeit"
+  ],
+  "lat": 49.29495310000004,
+  "lon": 8.648364522000065,
+  "occupation": "Berater/in - digitale Transformation",
+  "offer_type": "ARBEIT",
+  "plz": "69190",
+  "published": "2026-11-23",
+  "refnr": "10001-1004053913-S",
+  "salary_from": null,
+  "salary_to": null,
+  "search_terms": [
+   "KI"
+  ],
+  "street": "Altrottstraße 31",
+  "title": "(Senior) Manager Data & IT Energiewirtschaft (m/w/d)",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004053913-S"
+ },
+ {
+  "city": "Walldorf, Baden",
+  "company": "BearingPoint  GmbH",
+  "company_key": "bearingpoint",
+  "contract": "unbefristet",
+  "distance_km": 36.7,
+  "first_published": "2026-11-23",
+  "first_seen": "2026-11-30",
+  "homeoffice": true,
+  "hours": [
+   "Vollzeit"
+  ],
+  "lat": 49.29495310000004,
+  "lon": 8.648364522000065,
+  "occupation": "Berater/in - digitale Transformation",
+  "offer_type": "ARBEIT",
+  "plz": "69190",
+  "published": "2026-11-23",
+  "refnr": "10001-1004058246-S",
+  "salary_from": null,
+  "salary_to": null,
+  "search_terms": [
+   "Data Engineer"
+  ],
+  "street": "Altrottstraße 31",
+  "title": "Data Engineer / Data Architect (m/w/d)",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004058246-S"
+ },
+ {
+  "city": "Karlsruhe, Baden",
+  "company": "IONOS SE",
+  "company_key": "ionos",
+  "contract": "unbefristet",
+  "distance_km": 1.6,
+  "first_published": "2026-11-24",
+  "first_seen": "2026-11-30",
   "homeoffice": null,
   "hours": [
    "Vollzeit"
   ],
-  "lat": 49.006995512,
-  "lon": 8.413987327,
-  "occupation": "KI-Manager/in",
+  "lat": 48.992322464,
+  "lon": 8.402942172,
+  "occupation": "Cyber-Security-Consultant",
   "offer_type": "ARBEIT",
-  "plz": "76131",
-  "published": "2026-11-20",
-  "refnr": "10001-1004047973-S",
-  "salary_from": 38000,
-  "salary_to": 50000,
+  "plz": "76137",
+  "published": "2026-11-24",
+  "refnr": "10001-1004064765-S",
+  "salary_from": null,
+  "salary_to": null,
   "search_terms": [
-   "Machine Learning",
-   "Künstliche Intelligenz",
+   "KI"
+  ],
+  "street": "Hinterm Hauptbahnhof 5",
+  "title": "Cyber Security Engineer (w/m/d) Infrastructure & AI Platform Security",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004064765-S"
+ },
+ {
+  "city": "Karlsruhe, Baden",
+  "company": "PTA GmbH",
+  "company_key": "pta",
+  "contract": "unbefristet",
+  "distance_km": 0.8,
+  "first_published": "2026-11-26",
+  "first_seen": "2026-11-30",
+  "homeoffice": true,
+  "hours": [
+   "Vollzeit"
+  ],
+  "lat": 49.0069955,
+  "lon": 8.4139873,
+  "occupation": "Data Engineer",
+  "offer_type": "ARBEIT",
+  "plz": null,
+  "published": "2026-11-26",
+  "refnr": "10001-1004076906-S",
+  "salary_from": 65000.0,
+  "salary_to": 88000.0,
+  "search_terms": [
+   "Data Engineer",
    "KI"
   ],
   "street": "",
-  "title": "KI-Prozessberater (m/w/d)",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004047973-S"
+  "title": "Data Engineer (m/w/d) Data Platforms & AI",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004076906-S"
+ },
+ {
+  "city": "Ostelsheim",
+  "company": "SOTEC GmbH & Co KG",
+  "company_key": "sotec",
+  "contract": "unbefristet",
+  "distance_km": 45.2,
+  "first_published": "2026-11-27",
+  "first_seen": "2026-11-30",
+  "homeoffice": null,
+  "hours": [
+   "Vollzeit",
+   "Teilzeit"
+  ],
+  "lat": 48.7272964,
+  "lon": 8.8502125,
+  "occupation": "Informatiker/in (Weiterbildung)",
+  "offer_type": "ARBEIT",
+  "plz": "75395",
+  "published": "2026-11-27",
+  "refnr": "10001-1004081736-S",
+  "salary_from": null,
+  "salary_to": null,
+  "search_terms": [
+   "KI"
+  ],
+  "street": "Calwer Str. 11",
+  "title": "Software Entwickler (m/w/d) - AI, Robotics & Google Cloud",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004081736-S"
+ },
+ {
+  "city": "Oftersheim",
+  "company": "Gemeinde Oftersheim",
+  "company_key": "gemeinde-oftersheim",
+  "contract": null,
+  "distance_km": 41.8,
+  "first_published": "2026-11-27",
+  "first_seen": "2026-11-30",
+  "homeoffice": false,
+  "hours": [
+   "Teilzeit"
+  ],
+  "lat": 49.3616281,
+  "lon": 8.5932149,
+  "occupation": "Beamter/Beamtin - Gehobener bautechnischer Dienst",
+  "offer_type": "ARBEIT",
+  "plz": "68723",
+  "published": "2026-11-27",
+  "refnr": "11858-SDE-136461-STA-S",
+  "salary_from": null,
+  "salary_to": null,
+  "search_terms": [
+   "Klimaschutz"
+  ],
+  "street": "",
+  "title": "Sachbearbeitung für den Bereich „Bauverwaltung und Klimaschutz“ (m/w/d)",
+  "url": "https://www.stellenanzeigen.de/job/detail/SDE-136461/?utm_source=bundesagentur&utm_medium=unpaid-partner&utm_campaign=000"
  },
  {
   "city": "Ettlingen",
   "company": "SoftProject GmbH",
   "company_key": "softproject",
   "contract": null,
-  "distance_km": 8.6,
+  "distance_km": 8.5,
   "first_published": "2026-11-09",
   "first_seen": "2026-11-23",
   "homeoffice": false,
   "hours": [
    "Vollzeit"
   ],
-  "lat": 48.9299217,
-  "lon": 8.4036437,
+  "lat": 48.9302958,
+  "lon": 8.4041385,
   "occupation": "Data-Consultant",
   "offer_type": "ARBEIT",
   "plz": "76275",
@@ -1248,34 +1354,6 @@
   "company_key": "exxeta",
   "contract": null,
   "distance_km": 1.2,
-  "first_published": "2026-10-13",
-  "first_seen": "2026-10-19",
-  "homeoffice": false,
-  "hours": [
-   "Vollzeit"
-  ],
-  "lat": 49.0130301,
-  "lon": 8.3905711,
-  "occupation": "Data Engineer",
-  "offer_type": "ARBEIT",
-  "plz": "76133",
-  "published": "2026-10-13",
-  "refnr": "12336-a26f1192j0456072-S",
-  "salary_from": null,
-  "salary_to": null,
-  "search_terms": [
-   "Data Engineer"
-  ],
-  "street": "",
-  "title": "Data Engineer Celonis (all genders)",
-  "url": "https://gute-jobs.de/viewjob-sms6t?utm_source=jsba-premium&utm_medium=n-a&utm_campaign=jsba-premium&utm_term=data-engineer-celonis-all-genders"
- },
- {
-  "city": "Karlsruhe, Baden",
-  "company": "EXXETA AG",
-  "company_key": "exxeta",
-  "contract": null,
-  "distance_km": 1.2,
   "first_published": "2026-10-14",
   "first_seen": "2026-10-19",
   "homeoffice": false,
@@ -1329,64 +1407,6 @@
  },
  {
   "city": "Karlsruhe, Baden",
-  "company": "Siemens AG",
-  "company_key": "siemens",
-  "contract": "befristet",
-  "distance_km": 2.4,
-  "first_published": "2026-11-16",
-  "first_seen": "2026-11-23",
-  "homeoffice": false,
-  "hours": [
-   "Vollzeit"
-  ],
-  "lat": 49.0238672,
-  "lon": 8.4248419,
-  "occupation": "Ingenieur/in - Automatisierungstechnik",
-  "offer_type": "PRAKTIKUM_TRAINEE",
-  "plz": "76131",
-  "published": "2026-11-16",
-  "refnr": "12465-1654131-1-S",
-  "salary_from": null,
-  "salary_to": null,
-  "search_terms": [
-   "Künstliche Intelligenz",
-   "KI"
-  ],
-  "street": "",
-  "title": "Werkstudent (w/m/d) AI Automation",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1654131-1-S"
- },
- {
-  "city": "Karlsruhe, Baden",
-  "company": "Siemens AG",
-  "company_key": "siemens",
-  "contract": "unbefristet",
-  "distance_km": 2.4,
-  "first_published": "2026-11-20",
-  "first_seen": "2026-11-23",
-  "homeoffice": false,
-  "hours": [
-   "Vollzeit"
-  ],
-  "lat": 49.0238672,
-  "lon": 8.4248419,
-  "occupation": "Fachinformatiker/in - Daten- und Prozessanalyse",
-  "offer_type": "PRAKTIKUM_TRAINEE",
-  "plz": "76131",
-  "published": "2026-11-20",
-  "refnr": "12465-1656073-1-S",
-  "salary_from": null,
-  "salary_to": null,
-  "search_terms": [
-   "Data Science",
-   "KI"
-  ],
-  "street": "",
-  "title": "Masterarbeit: AI in Manufacturing",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12465-1656073-1-S"
- },
- {
-  "city": "Karlsruhe, Baden",
   "company": "BGV Badische Versicherungen",
   "company_key": "bgv-badische-versicherungen",
   "contract": null,
@@ -1418,7 +1438,7 @@
   "city": "Karlsruhe, Baden",
   "company": "dm-drogerie markt GmbH + Co.KG",
   "company_key": "dm-drogerie-markt",
-  "contract": null,
+  "contract": "unbefristet",
   "distance_km": 3.8,
   "first_published": "2026-10-12",
   "first_seen": "2026-10-19",
@@ -1426,8 +1446,8 @@
   "hours": [
    "Vollzeit"
   ],
-  "lat": 49.003011,
-  "lon": 8.455581,
+  "lat": 49.0030127,
+  "lon": 8.4555814,
   "occupation": "Data Scientist",
   "offer_type": "ARBEIT",
   "plz": "76227",
@@ -1451,42 +1471,14 @@
   "company_key": "dmtech",
   "contract": "unbefristet",
   "distance_km": 3.8,
-  "first_published": "2026-10-07",
-  "first_seen": "2026-10-12",
-  "homeoffice": null,
-  "hours": [
-   "Vollzeit"
-  ],
-  "lat": 49.003011,
-  "lon": 8.455581,
-  "occupation": "Machine Learning Engineer",
-  "offer_type": "ARBEIT",
-  "plz": "76227",
-  "published": "2026-10-07",
-  "refnr": "12787-270196071026-S",
-  "salary_from": null,
-  "salary_to": null,
-  "search_terms": [
-   "Machine Learning"
-  ],
-  "street": "Am dm-Platz 1",
-  "title": "Senior Machine Learning Engineer - Computer Vision (w/m/d)",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12787-270196071026-S"
- },
- {
-  "city": "Karlsruhe, Baden",
-  "company": "dmTECH GmbH",
-  "company_key": "dmtech",
-  "contract": "unbefristet",
-  "distance_km": 3.8,
   "first_published": "2026-09-25",
   "first_seen": "2026-09-25",
   "homeoffice": null,
   "hours": [
    "Vollzeit"
   ],
-  "lat": 49.003011,
-  "lon": 8.455581,
+  "lat": 49.003012743,
+  "lon": 8.455581445,
   "occupation": "Wirtschaftsinformatiker/in (Hochschule)",
   "offer_type": "ARBEIT",
   "plz": "76227",
@@ -1735,31 +1727,31 @@
  },
  {
   "city": "Heidelberg, Neckar",
-  "company": "E.ON Home Deutschland GmbH",
-  "company_key": "e-on-home-deutschland",
+  "company": "IG Metall",
+  "company_key": "ig-metall",
   "contract": "unbefristet",
-  "distance_km": 45.8,
-  "first_published": "2026-10-27",
-  "first_seen": "2026-11-02",
+  "distance_km": 49.5,
+  "first_published": "2026-11-25",
+  "first_seen": "2026-11-30",
   "homeoffice": false,
   "hours": [
    "Vollzeit"
   ],
-  "lat": 49.3745237,
-  "lon": 8.6882865,
-  "occupation": "IT-Projektleiter/in (Weiterbildung/Ausbildung)",
+  "lat": 49.4081402,
+  "lon": 8.6982411,
+  "occupation": "Politische/r Berater/in",
   "offer_type": "ARBEIT",
-  "plz": "69126",
-  "published": "2026-10-27",
-  "refnr": "13635-1bebd893_JB5283918-S",
+  "plz": "69117",
+  "published": "2026-11-25",
+  "refnr": "12811-2385654-S",
   "salary_from": null,
   "salary_to": null,
   "search_terms": [
    "KI"
   ],
-  "street": "",
-  "title": "Product Owner Plattform & KI-Integration (m/w/d)",
-  "url": "https://www.jobexport.de/job/5283918.html?exp=81&cid=1bebd893-f8f4-49c4-a1ae-1e5de11686ce"
+  "street": "Friedrich-Ebert-Anlage 24",
+  "title": "Organizer für strategische Erschließung der IT- und KI-Cluster (m/w/d),Heidelberg,Neckarsulm",
+  "url": "https://www.finest-jobs.com/stellenanzeige/Organizer-Fuer-Strategische-Erschliessung-Der-It-U-1335685?cp=BA"
  },
  {
   "city": "Heidelberg, Neckar",
@@ -1846,7 +1838,7 @@
   "company_key": "pta",
   "contract": null,
   "distance_km": 1.2,
-  "first_published": "2026-10-27",
+  "first_published": "2026-11-29",
   "first_seen": "2026-11-02",
   "homeoffice": true,
   "hours": null,
@@ -1855,7 +1847,7 @@
   "occupation": "Anwendungsprogrammierer/in",
   "offer_type": "ARBEIT",
   "plz": "76133",
-  "published": "2026-10-27",
+  "published": "2026-11-29",
   "refnr": "13644-313865-S",
   "salary_from": null,
   "salary_to": null,
@@ -1893,13 +1885,93 @@
   "url": "https://www.get-in-it.de/jobsuche/p314328?utm_source=arbeitsagentur&utm_medium=organic&utm_campaign=launch-basic"
  },
  {
+  "city": "Heidelberg, Neckar",
+  "company": "HMS Analytical Software",
+  "company_key": "hms-analytical-software",
+  "contract": null,
+  "distance_km": 48.6,
+  "first_published": "2026-11-24",
+  "first_seen": "2026-11-30",
+  "homeoffice": true,
+  "hours": null,
+  "lat": 49.4045988,
+  "lon": 8.6809657,
+  "occupation": "Anwendungsprogrammierer/in",
+  "offer_type": "ARBEIT",
+  "plz": "69115",
+  "published": "2026-11-24",
+  "refnr": "13644-315003-S",
+  "salary_from": null,
+  "salary_to": null,
+  "search_terms": [
+   "Data Engineer"
+  ],
+  "street": "",
+  "title": "Softwareentwickler / Data Engineer DevOps (m/w/d)",
+  "url": "https://www.get-in-it.de/jobsuche/p315003?utm_source=arbeitsagentur&utm_medium=organic&utm_campaign=launch-basic"
+ },
+ {
+  "city": "Heidelberg, Neckar",
+  "company": "HMS Analytical Software",
+  "company_key": "hms-analytical-software",
+  "contract": null,
+  "distance_km": 48.6,
+  "first_published": "2026-11-24",
+  "first_seen": "2026-11-30",
+  "homeoffice": true,
+  "hours": null,
+  "lat": 49.4045988,
+  "lon": 8.6809657,
+  "occupation": "Datenbankentwickler/in",
+  "offer_type": "ARBEIT",
+  "plz": "69115",
+  "published": "2026-11-24",
+  "refnr": "13644-315007-S",
+  "salary_from": null,
+  "salary_to": null,
+  "search_terms": [
+   "Machine Learning",
+   "Data Scientist",
+   "Data Engineer"
+  ],
+  "street": "",
+  "title": "AI Engineer / Data Scientist (m/w/d) – Machine Learning & Generative AI",
+  "url": "https://www.get-in-it.de/jobsuche/p315007?utm_source=arbeitsagentur&utm_medium=organic&utm_campaign=launch-basic"
+ },
+ {
+  "city": "Heidelberg, Neckar",
+  "company": "HMS Analytical Software",
+  "company_key": "hms-analytical-software",
+  "contract": null,
+  "distance_km": 48.6,
+  "first_published": "2026-11-24",
+  "first_seen": "2026-11-30",
+  "homeoffice": false,
+  "hours": null,
+  "lat": 49.4045988,
+  "lon": 8.6809657,
+  "occupation": "Datenbankentwickler/in",
+  "offer_type": "ARBEIT",
+  "plz": "69115",
+  "published": "2026-11-24",
+  "refnr": "13644-315008-S",
+  "salary_from": null,
+  "salary_to": null,
+  "search_terms": [
+   "Data Engineer"
+  ],
+  "street": "",
+  "title": "Data Engineer (m/w/d) – Data Platforms & Data Pipelines",
+  "url": "https://www.get-in-it.de/jobsuche/p315008?utm_source=arbeitsagentur&utm_medium=organic&utm_campaign=launch-basic"
+ },
+ {
   "city": "Karlsruhe, Baden",
   "company": "Nesto Software",
   "company_key": "nesto-software",
   "contract": null,
   "distance_km": 1.2,
-  "first_published": "2026-11-17",
-  "first_seen": "2026-11-23",
+  "first_published": "2026-11-26",
+  "first_seen": "2026-11-30",
   "homeoffice": true,
   "hours": null,
   "lat": 49.0130301,
@@ -1907,16 +1979,16 @@
   "occupation": "Datenbankentwickler/in",
   "offer_type": "ARBEIT",
   "plz": "76133",
-  "published": "2026-11-18",
-  "refnr": "13644-314332-S",
+  "published": "2026-11-26",
+  "refnr": "13644-315173-S",
   "salary_from": null,
   "salary_to": null,
   "search_terms": [
    "Data Scientist"
   ],
   "street": "",
-  "title": "Junior Data Scientist für automatische Dienstplanung (m/w/d)",
-  "url": "https://www.get-in-it.de/jobsuche/p314332?utm_source=arbeitsagentur&utm_medium=organic&utm_campaign=launch-basic"
+  "title": "Senior Data Scientist für Demand Forecasting und Workforce Analytics (m/w/d)",
+  "url": "https://www.get-in-it.de/jobsuche/p315173?utm_source=arbeitsagentur&utm_medium=organic&utm_campaign=launch-basic"
  },
  {
   "city": "Rülzheim",
@@ -2015,7 +2087,7 @@
   "occupation": "Ingenieur/in - Elektrotechnik",
   "offer_type": "ARBEIT",
   "plz": "76149",
-  "published": "2026-11-11",
+  "published": "2026-11-26",
   "refnr": "14225-2669df214d3745c8-S",
   "salary_from": null,
   "salary_to": null,
@@ -2053,62 +2125,6 @@
   "street": "Alte Kreisstrasse 42",
   "title": "Technischer Zeichner - Photovoltaik (m/w/d)",
   "url": "https://www.jobvector.de/job/technischer-zeichner-763e7703ab9de217/?utm_source=arbeitsagentur&utm_medium=partner&utm_campaign=tmcfdae_job_jid276058&utm_content=b2c&utm_term=tmf8eca_uic5b0a2db"
- },
- {
-  "city": "Karlsruhe, Baden",
-  "company": "WIBU-SYSTEMS AG",
-  "company_key": "wibu-systems",
-  "contract": null,
-  "distance_km": 1.7,
-  "first_published": "2026-10-29",
-  "first_seen": "2026-11-02",
-  "homeoffice": true,
-  "hours": [
-   "Vollzeit"
-  ],
-  "lat": 49.000383,
-  "lon": 8.4244095,
-  "occupation": "Informatiker/in",
-  "offer_type": "ARBEIT",
-  "plz": "76137",
-  "published": "2026-11-13",
-  "refnr": "14225-775bb06903c140a8-S",
-  "salary_from": null,
-  "salary_to": null,
-  "search_terms": [
-   "KI"
-  ],
-  "street": "Zimmerstrasse 5",
-  "title": "Sicherheitsingenieur - KI (m/w/d)",
-  "url": "https://www.jobvector.de/job/sicherheitsingenieur-775bb06903c140a8/?utm_source=arbeitsagentur&utm_medium=partner&utm_campaign=tmcfdae_job_jid275461&utm_content=b2c&utm_term=tmf8eca_uic34e07f3"
- },
- {
-  "city": "Pforzheim",
-  "company": "itmX GmbH",
-  "company_key": "itmx",
-  "contract": null,
-  "distance_km": 27.2,
-  "first_published": "2026-10-29",
-  "first_seen": "2026-11-02",
-  "homeoffice": true,
-  "hours": [
-   "Vollzeit"
-  ],
-  "lat": 48.914991,
-  "lon": 8.747694,
-  "occupation": "Informatiker/in",
-  "offer_type": "ARBEIT",
-  "plz": "75181",
-  "published": "2026-11-13",
-  "refnr": "14225-8520b975f2657d81-S",
-  "salary_from": 55000.0,
-  "salary_to": 70000.0,
-  "search_terms": [
-   "Data Scientist"
-  ],
-  "street": "Im Ludlein 6",
-  "title": "Data Scientist - IT-Architekt (m/w/d)",
-  "url": "https://www.jobvector.de/job/data-scientist-8520b975f2657d81/?utm_source=arbeitsagentur&utm_medium=partner&utm_campaign=tmcfdae_job_jid275666&utm_content=b2c&utm_term=tmf8eca_uicb5024f9"
  },
  {
   "city": "Leonberg, Württemberg",
@@ -2193,34 +2209,6 @@
   "street": "",
   "title": "Duales Studium - Wirtschaftsinformatik Data Science & KI (w/m/d) (Start 2027)",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15086-44551333-114-S"
- },
- {
-  "city": "Karlsruhe, Baden",
-  "company": "Siemens Energy Global GmbH & Co. KG",
-  "company_key": "siemens-energy-global",
-  "contract": "unbefristet",
-  "distance_km": 5.7,
-  "first_published": "2026-07-10",
-  "first_seen": "2026-09-24",
-  "homeoffice": false,
-  "hours": [
-   "Vollzeit"
-  ],
-  "lat": 49.0371748,
-  "lon": 8.340292,
-  "occupation": "Vertriebsingenieur/in",
-  "offer_type": "ARBEIT",
-  "plz": "76187",
-  "published": "2026-11-11",
-  "refnr": "15170-470192085-S",
-  "salary_from": null,
-  "salary_to": null,
-  "search_terms": [
-   "Energiewende"
-  ],
-  "street": "",
-  "title": "Senior Sales Decarbonization - Control Solutions (m/w/d)",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15170-470192085-S"
  },
  {
   "city": "Wiesloch",
@@ -2323,8 +2311,8 @@
   "hours": [
    "Vollzeit"
   ],
-  "lat": 49.027158832001,
-  "lon": 8.448173185,
+  "lat": 49.027543457,
+  "lon": 8.448298887,
   "occupation": "IT-Berater/in",
   "offer_type": "ARBEIT",
   "plz": "76139",
@@ -2891,15 +2879,15 @@
   "company": "Robert Bosch GmbH",
   "company_key": "robert-bosch",
   "contract": "befristet",
-  "distance_km": 46.7,
+  "distance_km": 46.5,
   "first_published": "2026-10-28",
   "first_seen": "2026-11-02",
   "homeoffice": false,
   "hours": [
    "Vollzeit"
   ],
-  "lat": 48.7689256,
-  "lon": 8.928216,
+  "lat": 48.7706685,
+  "lon": 8.9269302,
   "occupation": "Fachwirt/in - Marktforschung",
   "offer_type": "PRAKTIKUM_TRAINEE",
   "plz": "71272",
@@ -3000,6 +2988,63 @@
   "street": "",
   "title": "Promotion - Prädiktive Modellierung von Silikongelen an der Schnittstelle von Polymerphysik und nume",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF300767N-ed96179-S"
+ },
+ {
+  "city": "Renningen",
+  "company": "Robert Bosch GmbH",
+  "company_key": "robert-bosch",
+  "contract": "befristet",
+  "distance_km": 46.5,
+  "first_published": "2026-11-26",
+  "first_seen": "2026-11-30",
+  "homeoffice": false,
+  "hours": [
+   "Vollzeit"
+  ],
+  "lat": 48.7706685,
+  "lon": 8.9269302,
+  "occupation": "Fachwirt/in - Marktforschung",
+  "offer_type": "PRAKTIKUM_TRAINEE",
+  "plz": "71272",
+  "published": "2026-11-26",
+  "refnr": "15986-REF301912T-febeb07-S",
+  "salary_from": null,
+  "salary_to": null,
+  "search_terms": [
+   "Simulation"
+  ],
+  "street": "",
+  "title": "Praktikum Simulationsgestützte Analyse und Optimierung der Regelung von Wärmepumpensystemen",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF301912T-febeb07-S"
+ },
+ {
+  "city": "Bühl, Baden",
+  "company": "Robert Bosch GmbH",
+  "company_key": "robert-bosch",
+  "contract": "befristet",
+  "distance_km": 39.6,
+  "first_published": "2026-11-26",
+  "first_seen": "2026-11-30",
+  "homeoffice": false,
+  "hours": [
+   "Vollzeit"
+  ],
+  "lat": 48.6908164,
+  "lon": 8.1558133,
+  "occupation": "Schichtführer/in",
+  "offer_type": "PRAKTIKUM_TRAINEE",
+  "plz": "77815",
+  "published": "2026-11-26",
+  "refnr": "15986-REF301959J-f477994-S",
+  "salary_from": null,
+  "salary_to": null,
+  "search_terms": [
+   "Simulation",
+   "Modellierung"
+  ],
+  "street": "",
+  "title": "Pflichtpraktikum Simulation & Digitaler Zwilling in der Fertigung – Elektrifizierte Antriebssysteme",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/15986-REF301959J-f477994-S"
  },
  {
   "city": "Baden-Baden",
@@ -3116,6 +3161,35 @@
   "street": "",
   "title": "Senior Data Engineer* / Machine Learning Engineer*",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/16752-r5333-S"
+ },
+ {
+  "city": "Keltern",
+  "company": "Bellmer GmbH",
+  "company_key": "bellmer",
+  "contract": null,
+  "distance_km": 16.9,
+  "first_published": "2026-11-24",
+  "first_seen": "2026-11-30",
+  "homeoffice": false,
+  "hours": [
+   "Vollzeit"
+  ],
+  "lat": 48.8872694,
+  "lon": 8.5468267,
+  "occupation": "Data Scientist",
+  "offer_type": "ARBEIT",
+  "plz": "75210",
+  "published": "2026-11-24",
+  "refnr": "17338-715d8e4284b8439aaf-S",
+  "salary_from": 30000.0,
+  "salary_to": 70000.0,
+  "search_terms": [
+   "Data Scientist",
+   "KI"
+  ],
+  "street": "Hauptstrasse 37",
+  "title": "Mitarbeiter Digitalisierung & KI (m/w/d) - Hybrid",
+  "url": "https://germantechjobs.de/jobs/Bellmer-GmbH-Mitarbeiter-Digitalisierung--KI-mwd?utm_source=ba_int&utm_medium=ba_int&utm_campaign=ba_int"
  },
  {
   "city": "Heidelberg, Neckar",
@@ -3349,6 +3423,7 @@
   "salary_from": null,
   "salary_to": null,
   "search_terms": [
+   "Data Engineer",
    "KI"
   ],
   "street": "",
@@ -3607,6 +3682,7 @@
   "salary_from": null,
   "salary_to": null,
   "search_terms": [
+   "Machine Learning",
    "Data Science",
    "Data Engineer",
    "KI"
@@ -3668,6 +3744,7 @@
   "salary_from": null,
   "salary_to": null,
   "search_terms": [
+   "Data Engineer",
    "KI"
   ],
   "street": "",
@@ -3696,11 +3773,12 @@
   "salary_from": null,
   "salary_to": null,
   "search_terms": [
+   "Machine Learning",
    "Data Engineer",
    "KI"
   ],
   "street": "",
-  "title": "NTT DATA Deutschland SE: Forward Deployed Engineer (w/m/x) - AI & Enterprise Solutions 1 1",
+  "title": "NTT DATA Deutschland SE: Private AI Architect (w/m/x) - GenAI, LLM & AI Platform Engineering",
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/19913-3087851795129201-S"
  }
 ]

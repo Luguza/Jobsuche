@@ -1345,8 +1345,8 @@
  },
  {
   "id": "node/10892010435",
-  "lat": 49.000664,
-  "lon": 8.424935,
+  "lat": 49.000599,
+  "lon": 8.424898,
   "name": "IT Security Club",
   "tags": {
    "addr:city": "Karlsruhe",
@@ -2600,8 +2600,8 @@
  },
  {
   "id": "node/11360126110",
-  "lat": 49.010902,
-  "lon": 8.531657,
+  "lat": 49.010845,
+  "lon": 8.531587,
   "name": "Bambeela",
   "tags": {
    "addr:city": "Pfinztal",
@@ -4975,15 +4975,6 @@
   "lat": 49.406169,
   "lon": 8.685004,
   "name": "OT-Gruppe",
-  "tags": {
-   "office": "company"
-  }
- },
- {
-  "id": "node/12121834546",
-  "lat": 49.29071,
-  "lon": 8.640708,
-  "name": "Molex Deutschland GmbH - Global Sales and Marketing",
   "tags": {
    "office": "company"
   }
@@ -9543,7 +9534,7 @@
   "id": "node/13673167626",
   "lat": 49.406705,
   "lon": 8.677876,
-  "name": "Selbsthilfebüro Heidelberg",
+  "name": "Heidelberger Selbsthilfebüro",
   "tags": {
    "contact:website": "https://www.selbsthilfe-heidelberg.de/",
    "office": "company"
@@ -11376,6 +11367,29 @@
    "addr:street": "Daimlerstraße",
    "office": "company",
    "website": "https://www.stud-welding.de/"
+  }
+ },
+ {
+  "id": "node/14408783663",
+  "lat": 49.375505,
+  "lon": 8.582869,
+  "name": "Küchen Kall",
+  "tags": {
+   "office": "company"
+  }
+ },
+ {
+  "id": "node/14419737575",
+  "lat": 49.000542,
+  "lon": 8.424958,
+  "name": "Creapolis",
+  "tags": {
+   "addr:city": "Karlsruhe",
+   "addr:housenumber": "3",
+   "addr:postcode": "76137",
+   "addr:street": "Zimmerstraße",
+   "contact:website": "https://creapolis.de/",
+   "office": "company"
   }
  },
  {
@@ -21172,14 +21186,14 @@
   "id": "node/5230110411",
   "lat": 49.0002,
   "lon": 8.467342,
-  "name": "ISB",
+  "name": "Conet",
   "tags": {
    "addr:city": "Karlsruhe",
    "addr:housenumber": "24",
    "addr:postcode": "76227",
    "addr:street": "Zur Gießerei",
    "office": "company",
-   "website": "https://www.conet-isb.de/"
+   "website": "https://www.conet.de"
   }
  },
  {
@@ -23182,8 +23196,8 @@
  },
  {
   "id": "node/6150051154",
-  "lat": 49.40649,
-  "lon": 8.677897,
+  "lat": 49.406641,
+  "lon": 8.677864,
   "name": "euTB - Ergänzende unabhängige Teilhabeberatung",
   "tags": {
    "addr:city": "Heidelberg",
@@ -29858,8 +29872,8 @@
  },
  {
   "id": "relation/8187840",
-  "lat": 48.675996,
-  "lon": 7.9309,
+  "lat": 48.6757,
+  "lon": 7.930803,
   "name": "Zimmer Group",
   "tags": {
    "addr:city": "Rheinau",
@@ -30537,8 +30551,8 @@
  },
  {
   "id": "way/116530667",
-  "lat": 48.683182,
-  "lon": 7.937449,
+  "lat": 48.683234,
+  "lon": 7.937348,
   "name": "Alfa-Cut 3D Wasserstrahlschneiden",
   "tags": {
    "addr:city": "Rheinau",
@@ -33976,14 +33990,14 @@
   "id": "way/299684961",
   "lat": 48.723689,
   "lon": 8.355904,
-  "name": "Edeka Neukauf Fitterer",
+  "name": "Katz GmbH & Co. KG",
   "tags": {
    "addr:city": "Weisenbach",
    "addr:housenumber": "2",
    "addr:postcode": "76599",
    "addr:street": "Hauptstraße",
-   "contact:website": "http://www.thekatzgroup.com",
-   "office": "company"
+   "office": "company",
+   "website": "http://www.thekatzgroup.com"
   }
  },
  {
@@ -37088,7 +37102,7 @@
  {
   "id": "way/503244088",
   "lat": 49.024372,
-  "lon": 8.464609,
+  "lon": 8.464582,
   "name": "Fuchs Fertigteilwerk Karlsruhe",
   "tags": {
    "addr:city": "Karlsruhe",
@@ -37191,7 +37205,7 @@
  },
  {
   "id": "way/516868749",
-  "lat": 49.028,
+  "lat": 49.028004,
   "lon": 8.441465,
   "name": "Fraunhofer-Institut für System- und Innovationsforschung ISI",
   "tags": {
@@ -37832,8 +37846,8 @@
  },
  {
   "id": "way/670339131",
-  "lat": 48.968423,
-  "lon": 8.957289,
+  "lat": 48.968317,
+  "lon": 8.95764,
   "name": "Ensinger Mineral-Heilquellen",
   "tags": {
    "addr:city": "Vaihingen an der Enz",
@@ -38186,7 +38200,7 @@
  {
   "id": "way/691627034",
   "lat": 49.219843,
-  "lon": 8.471216,
+  "lon": 8.471648,
   "name": "Gawronski",
   "tags": {
    "contact:website": "http://www.gawronski.de/",
