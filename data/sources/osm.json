@@ -3152,7 +3152,7 @@
   "id": "node/11610910069",
   "lat": 49.210478,
   "lon": 8.366113,
-  "name": "UEF Eisenbahn--Verkehrsgesellschaft",
+  "name": "UEF Eisenbahn-Verkehrsgesellschaft",
   "tags": {
    "addr:city": "Germersheim",
    "addr:housenumber": "4",
@@ -9678,6 +9678,15 @@
   }
  },
  {
+  "id": "node/13696684047",
+  "lat": 49.402324,
+  "lon": 8.672211,
+  "name": "Ascendis Pharma",
+  "tags": {
+   "office": "company"
+  }
+ },
+ {
   "id": "node/13702476957",
   "lat": 49.375794,
   "lon": 8.53336,
@@ -11390,6 +11399,34 @@
    "addr:street": "Zimmerstraße",
    "contact:website": "https://creapolis.de/",
    "office": "company"
+  }
+ },
+ {
+  "id": "node/14458490034",
+  "lat": 49.000253,
+  "lon": 8.366985,
+  "name": "exceit GmbH",
+  "tags": {
+   "addr:city": "Karlsruhe",
+   "addr:housenumber": "5",
+   "addr:postcode": "76185",
+   "addr:street": "Griesbachstraße",
+   "office": "company",
+   "website": "https://www.exceit.de"
+  }
+ },
+ {
+  "id": "node/14458607684",
+  "lat": 49.243984,
+  "lon": 8.635605,
+  "name": "nullacht15 GmbH",
+  "tags": {
+   "addr:city": "St. Leon-Rot",
+   "addr:housenumber": "29",
+   "addr:postcode": "68789",
+   "addr:street": "Opelstraße",
+   "office": "company",
+   "website": "https://www.nullacht15.com"
   }
  },
  {
@@ -18117,7 +18154,7 @@
   "id": "node/4441275763",
   "lat": 49.313841,
   "lon": 8.415073,
-  "name": "Jan Kwade & Sohn KG - Indutrial Service",
+  "name": "Jan Kwade & Sohn KG - Industrial Service",
   "tags": {
    "addr:city": "Speyer",
    "addr:housenumber": "5",
@@ -29376,24 +29413,28 @@
  },
  {
   "id": "node/9921415543",
-  "lat": 48.99528,
-  "lon": 8.449486,
+  "lat": 49.02305,
+  "lon": 8.4606,
   "name": "OPVengineering",
   "tags": {
    "addr:city": "Karlsruhe",
-   "addr:housenumber": "4",
-   "addr:postcode": "76227",
-   "addr:street": "Fiduciastraße",
+   "addr:housenumber": "12",
+   "addr:postcode": "76139",
+   "addr:street": "An der Tagweide",
    "office": "company",
    "website": "http://opvengineering.de/"
   }
  },
  {
   "id": "node/9921415544",
-  "lat": 48.990024,
-  "lon": 8.44641,
-  "name": "OPVengineering",
+  "lat": 49.023013,
+  "lon": 8.461021,
+  "name": "OPVengineering Warenannahme & Produktion",
   "tags": {
+   "addr:city": "Karlsruhe",
+   "addr:housenumber": "12",
+   "addr:postcode": "76139",
+   "addr:street": "An der Tagweide",
    "man_made": "works",
    "operator": "OPVengineering GmbH",
    "product": "machinery",
@@ -35971,8 +36012,8 @@
  },
  {
   "id": "way/409104950",
-  "lat": 49.223472,
-  "lon": 8.646397,
+  "lat": 49.223679,
+  "lon": 8.646363,
   "name": "Terex Fuchs",
   "tags": {
    "addr:city": "Bad Schönborn",

@@ -2649,5 +2649,278 @@
    }
   ],
   "timestamp": "2026-11-30T04:24:34+00:00"
+ },
+ {
+  "companies": 281,
+  "jobs": 118,
+  "new_companies": [
+   {
+    "key": "ang",
+    "name": "ANG GmbH",
+    "score": 2
+   },
+   {
+    "key": "gmt-gummi-metall-technik",
+    "name": "GMT Gummi-Metall-Technik GmbH",
+    "score": 3
+   },
+   {
+    "key": "gp-joule",
+    "name": "GP Joule GmbH",
+    "score": 3
+   },
+   {
+    "key": "grenke",
+    "name": "Grenke AG",
+    "score": 4
+   },
+   {
+    "key": "hochschule-karlsruhe-technik-wirtschaft",
+    "name": "Hochschule Karlsruhe Technik und Wirtschaft",
+    "score": 5
+   },
+   {
+    "key": "kassenaerztliche-vereinigung-rheinland-pfalz",
+    "name": "Kassenärztliche Vereinigung Rheinland-Pfalz",
+    "score": 0
+   },
+   {
+    "key": "safetec",
+    "name": "Safetec",
+    "score": 3
+   },
+   {
+    "key": "witt",
+    "name": "Witt-Gruppe",
+    "score": 3
+   }
+  ],
+  "new_jobs": [
+   {
+    "company": "GP Joule GmbH",
+    "refnr": "10001-1004086019-S",
+    "title": "Servicetechniker*in für die Instandhaltung von Freiflächen-Solaranlagen"
+   },
+   {
+    "company": "Hochschule Karlsruhe Technik und Wirtschaft",
+    "refnr": "10001-1004087485-S",
+    "title": "W2_Professur Anwendungen im Quantencomputing – Quantengestützte Künstliche Intelligenz"
+   },
+   {
+    "company": "GMT Gummi-Metall-Technik GmbH",
+    "refnr": "10001-1004096270-S",
+    "title": "Data & Analytics Consultant (m/w/d)"
+   },
+   {
+    "company": "Safetec GmbH",
+    "refnr": "10001-1004099339-S",
+    "title": "Informatiker / Naturwissenschaftler / Ingenieur als AI Specialist (m/w/d)"
+   },
+   {
+    "company": "Hochschule Karlsruhe Technik und Wirtschaft",
+    "refnr": "10001-1004104648-S",
+    "title": "Wissenschaftlicher Mitarbeiter (m/w/d) im Bereich KI - Agentensysteme"
+   },
+   {
+    "company": "Kassenärztliche Vereinigung Rheinland-Pfalz",
+    "refnr": "10001-1004108239-S",
+    "title": "Senior Referent (w/m/d) Wissensmanagement & KI-Integration"
+   },
+   {
+    "company": "ANG GmbH",
+    "refnr": "10001-1004115145-S",
+    "title": "KI-Prozessberater (m/w/d)"
+   },
+   {
+    "company": "Gemeinde Oftersheim",
+    "refnr": "12781-16428559-KAL-S",
+    "title": "Sachbearbeitung für den Bereich Bauverwaltung und Klimaschutz (m/w/d)"
+   },
+   {
+    "company": "Witt-Gruppe",
+    "refnr": "14922-149340-S",
+    "title": "(Senior) Data Engineer (m/w/d)"
+   },
+   {
+    "company": "Witt-Gruppe",
+    "refnr": "14922-149341-S",
+    "title": "Data Engineer (m/w/d)"
+   },
+   {
+    "company": "Theo Bechtold GmbH + Co. KG Fensterfabrik und Wintergärten",
+    "refnr": "15053-k40986.413-S",
+    "title": "Servicetechniker PV & Batteriespeicher (m/w/d)"
+   },
+   {
+    "company": "Robert Bosch GmbH",
+    "refnr": "15986-REF302136V-1ab83fa-S",
+    "title": "Masterarbeit: KI-gestützte Vorhersage nichtlinearer gekoppelter dynamischer Systeme (w/m/div.)"
+   },
+   {
+    "company": "GRENKE AG",
+    "refnr": "17784-44611010-123-S",
+    "title": "Data Scientist / Modellierer (m/w/d)"
+   }
+  ],
+  "removed_companies": [
+   {
+    "key": "deutsches-krebsforschungszentrum",
+    "name": "Deutsches Krebsforschungszentrum",
+    "score": 0
+   },
+   {
+    "key": "inneo-solutions",
+    "name": "INNEO Solutions GmbH",
+    "score": 2
+   },
+   {
+    "key": "ntt-data-deutschland",
+    "name": "NTT DATA Deutschland SE",
+    "score": 5
+   },
+   {
+    "key": "photargo",
+    "name": "Photargo GmbH",
+    "score": 3
+   }
+  ],
+  "removed_jobs": [
+   {
+    "company": "INNEO Solutions GmbH",
+    "refnr": "10001-1003092819-S",
+    "title": "Solution Architect – Modern Work & AI (m/w/d)"
+   },
+   {
+    "company": "Krannich Group GmbH",
+    "refnr": "10001-1003523801-S",
+    "title": "(Senior) Produktmanager im Photovoltaik-Großhandel (m/w/d)"
+   },
+   {
+    "company": "IONOS SE",
+    "refnr": "10001-1003612530-S",
+    "title": "AI Sales Strategy Manager (w/m/d)"
+   },
+   {
+    "company": "Deutsches Krebsforschungszentrum",
+    "refnr": "10001-1004003747-S",
+    "title": "PhD Positions in Agentic AI for Medical Image Analysis"
+   },
+   {
+    "company": "dm-drogerie markt GmbH + Co.KG",
+    "refnr": "12787-269302121026-S",
+    "title": "Data Scientist Inventur und Bestandsführung (w/m/d)"
+   },
+   {
+    "company": "dm-drogerie markt GmbH + Co.KG",
+    "refnr": "12787-271019051026-S",
+    "title": "Geschäftsprozess- und Datenmanager Daten & KI (w/m/d)"
+   },
+   {
+    "company": "HMS Analytical Software",
+    "refnr": "13644-296843-S",
+    "title": "Quereinsteiger Physiker / Mathematiker als Software Engineer Data Analytics (mwd)"
+   },
+   {
+    "company": "Thüga Energienetze GmbH",
+    "refnr": "13645-287758-S",
+    "title": "Projektleiter Netzmanagement / Smart Grid (m/w/d)"
+   },
+   {
+    "company": "Photargo GmbH",
+    "refnr": "14225-2669df214d3745c8-S",
+    "title": "Elektroingenieur - Projektleiter Photovoltaik (m/w/d)"
+   },
+   {
+    "company": "Photargo GmbH",
+    "refnr": "14225-763e7703ab9de217-S",
+    "title": "Technischer Zeichner - Photovoltaik (m/w/d)"
+   },
+   {
+    "company": "Theo Bechtold GmbH + Co. KG Fensterfabrik und Wintergärten",
+    "refnr": "15053-k40986.412-S",
+    "title": "Servicetechniker PV & Batteriespeicher (m/w/d)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3000711795129201-S",
+    "title": "NTT DATA Deutschland SE: Lead Consultant AI & Cloud Development (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3056331795129201-S",
+    "title": "NTT DATA Deutschland SE: Senior AI & GenAI Architect (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3065481795129201-S",
+    "title": "NTT DATA Deutschland SE: Head of Data & Analytics (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3070401795129201-S",
+    "title": "NTT DATA Deutschland SE: SAP AI Lead Architect (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3070741795129201-S",
+    "title": "NTT DATA Deutschland SE: SAP Data & Analytics (Senior) Consultant (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3074751795129201-S",
+    "title": "NTT DATA Deutschland SE: Senior AI Engineer (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3074991795129201-S",
+    "title": "NTT DATA Deutschland SE: Senior AI Client Delivery Manager (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3079521795042801-S",
+    "title": "NTT DATA Deutschland SE: AI Go-to-Market Large Deal Seller (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3079631795042801-S",
+    "title": "NTT DATA Deutschland SE: AI Go-to-Market Insurance DACH Lead/Managing Consultant (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3079741795042801-S",
+    "title": "NTT DATA Deutschland SE: AI Go-to-Market Banking DACH Lead (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3080181795042801-S",
+    "title": "NTT DATA Deutschland SE: AI Go-to-Market Insurance DACH Lead (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3084091795129201-S",
+    "title": "NTT DATA Deutschland SE: Strategic AI Alliance Manager (w/m/x)"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3085001795129201-S",
+    "title": "NTT DATA Deutschland SE: Forward Deployed Engineer (w/m/x) - AI & Enterprise Solutions"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3085121794870001-S",
+    "title": "NTT DATA Deutschland SE: Lead Forward Deployed Engineer (w/m/x) - AI & Enterprise Solutions"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3087731795129201-S",
+    "title": "NTT DATA Deutschland SE: Lead Private AI Architect (w/m/x) - GenAI, LLM & Enterprise AI Platforms"
+   },
+   {
+    "company": "NTT DATA Deutschland SE",
+    "refnr": "19913-3087851795129201-S",
+    "title": "NTT DATA Deutschland SE: Private AI Architect (w/m/x) - GenAI, LLM & AI Platform Engineering"
+   }
+  ],
+  "timestamp": "2026-12-07T04:24:31+00:00"
  }
 ]

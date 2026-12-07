@@ -1,12 +1,12 @@
 {
  "baseline": "2026-09-24",
  "counts": {
-  "companies": 277,
-  "companies_with_jobs": 55,
-  "jobs": 132,
-  "osm_raw": 3199,
+  "companies": 281,
+  "companies_with_jobs": 58,
+  "jobs": 118,
+  "osm_raw": 3202,
   "seed": 11,
-  "wikidata_raw": 599
+  "wikidata_raw": 601
  },
  "region": {
   "lat": 49.0069,
@@ -15,11 +15,11 @@
   "radius_km": 50
  },
  "score_methods": {
-  "stichwörter": 277
+  "stichwörter": 281
  },
  "sources": {
   "osm": "aktuell",
   "wikidata": "aktuell"
  },
- "updated": "2026-11-30T04:24:34+00:00"
+ "updated": "2026-12-07T04:24:31+00:00"
 }

@@ -58,6 +58,11 @@
   "lon": 8.426213
  },
  "gemeindewerke herxheim": null,
+ "grenke ag": {
+  "display_name": "GRENKE AG, 20, Heinrich-von-Stephan-Straße, Unterwiehre-Nord, Wiehre, Freiburg im Breisgau, Baden-Württemberg, 79100, Deutschland",
+  "lat": 47.990766,
+  "lon": 7.838093
+ },
  "haid-und-neu-straße 10-14, 76131 karlsruhe": {
   "display_name": "FZI Forschungszentrum Informatik, 10-14, Haid-und-Neu-Straße, Oststadt Nördlicher Teil, Oststadt, Karlsruhe, Baden-Württemberg, 76131, Deutschland",
   "lat": 49.012038,
@@ -92,6 +97,11 @@
  "ruprecht-karls-universitat heidelberg physikalisch-chemisches institut": null,
  "ruprecht-karls-universität heidelberg institut für theoretische astrophysik": null,
  "ruprecht-karls-universität heidelberg institut für umweltphysik": null,
+ "safetec": {
+  "display_name": "Safetec, 19, Straßheimer Straße, Friedberg, Friedberg (Hessen), Wetteraukreis, Hessen, 61169, Deutschland",
+  "lat": 50.322392,
+  "lon": 8.738594
+ },
  "solar promotion gmbh": null,
  "solarcraft gmbh": null,
  "stadtwerke baden-baden": {

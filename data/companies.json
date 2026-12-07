@@ -51,7 +51,7 @@
   "description": "deutsches Bildungsunternehmen im Bereich KI-Weiterbildung (gegründet 2023)",
   "distance_km": 33.0,
   "first_seen": "2026-09-24",
-  "industry": "künstliche Intelligenz; Ausbildung",
+  "industry": "Ausbildung; künstliche Intelligenz",
   "key": "a-leecon",
   "lat": 49.293333,
   "loc_source": "wikidata_hq",
@@ -499,6 +499,26 @@
    "Firma"
   ],
   "website": "https://www.andrena.de/"
+ },
+ {
+  "address": "76131 Karlsruhe, Baden",
+  "city": "Karlsruhe, Baden",
+  "distance_km": 0.8,
+  "first_seen": "2026-12-07",
+  "job_refs": [
+   "10001-1004115145-S"
+  ],
+  "key": "ang",
+  "lat": 49.006995512,
+  "loc_source": "ba",
+  "lon": 8.413987327,
+  "name": "ANG GmbH",
+  "reason": "Methodik: KI.",
+  "score": 2,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
  },
  {
   "description": "Karlsruher Unternehmen",
@@ -1089,43 +1109,6 @@
   "website": "https://deutsche-erdwaerme.de/"
  },
  {
-  "description": "biomedizinische Forschungsinstitution in Heidelberg",
-  "distance_km": 49.8,
-  "first_seen": "2026-11-02",
-  "industry": "Forschung; Krankenhäuser und Rehabilitationskliniken",
-  "job_refs": [
-   "10001-1004003747-S"
-  ],
-  "key": "deutsches-krebsforschungszentrum",
-  "lat": 49.41816,
-  "loc_source": "osm",
-  "lon": 8.674367,
-  "meta_description": "Das Deutsche Krebsforschungszentrum (DKFZ) ist mit mehr als 3.000 Mitarbeiterinnen und Mitarbeitern die größte biomedizinische Forschungseinrichtung in Deutschland. Über 1000 Wissenschaftlerinnen und Wissenschaftler erforschen im DKFZ, wie Krebs entsteht, erfassen Krebsrisikofaktoren und suchen nach neuen Strategien, die verhindern, dass Menschen an Krebs erkranken. Sie entwickeln neue Methoden, m",
-  "meta_title": "Startseite - Deutsches Krebsforschungszentrum",
-  "name": "Deutsches Krebsforschungszentrum",
-  "reason": "Methodik: AI, PhD, Krebsforschungszentrum; Abzug: DKFZ.",
-  "refs": {
-   "osm": [
-    "relation/17815884"
-   ],
-   "wikidata": [
-    "Q449325"
-   ]
-  },
-  "score": 0,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba",
-   "osm",
-   "wikidata"
-  ],
-  "tags": [
-   "Forschungseinrichtung",
-   "biology;medicine"
-  ],
-  "website": "https://www.dkfz.de/de/"
- },
- {
   "address": "Emmy-Noether-Straße 17, 76131 Karlsruhe",
   "city": "Karlsruhe",
   "distance_km": 2.9,
@@ -1251,8 +1234,6 @@
   "first_seen": "2026-09-24",
   "industry": "Drogerie",
   "job_refs": [
-   "12787-269302121026-S",
-   "12787-271019051026-S",
    "12787-272617221026-S",
    "13649-13465846AB-S"
   ],
@@ -1262,7 +1243,7 @@
   "lon": 8.455679,
   "meta_title": "dm-drogerie markt - dauerhaft günstig online kaufen",
   "name": "dm-drogerie markt GmbH + Co. KG",
-  "reason": "Methodik: KI, Data Scientist, Data.",
+  "reason": "Methodik: Data Scientist, Data.",
   "refs": {
    "osm": [
     "node/6597207390"
@@ -1271,7 +1252,7 @@
     "Q266572"
    ]
   },
-  "score": 5,
+  "score": 4,
   "score_method": "stichwörter",
   "sources": [
    "ba",
@@ -1557,7 +1538,7 @@
   "description": "deutsches Energieversorgungsunternehmen",
   "distance_km": 2.5,
   "first_seen": "2026-09-27",
-  "industry": "Energieindustrie; Energieversorgung",
+  "industry": "Energieversorgung; Energieindustrie",
   "key": "enbw-energie-baden-wuerttemberg",
   "lat": 49.006311,
   "loc_source": "seed",
@@ -2236,7 +2217,8 @@
   "distance_km": 41.8,
   "first_seen": "2026-11-30",
   "job_refs": [
-   "11858-SDE-136461-STA-S"
+   "11858-SDE-136461-STA-S",
+   "12781-16428559-KAL-S"
   ],
   "key": "gemeinde-oftersheim",
   "lat": 49.3616281,
@@ -2440,6 +2422,46 @@
   "website": "https://glaston.net/"
  },
  {
+  "address": "Liechtersmatten 5, 77815 Bühl, Baden",
+  "city": "Bühl, Baden",
+  "distance_km": 39.0,
+  "first_seen": "2026-12-07",
+  "job_refs": [
+   "10001-1004096270-S"
+  ],
+  "key": "gmt-gummi-metall-technik",
+  "lat": 48.7104684,
+  "loc_source": "ba",
+  "lon": 8.1190769,
+  "name": "GMT Gummi-Metall-Technik GmbH",
+  "reason": "Methodik: Analytics, Data.",
+  "score": 3,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
+ },
+ {
+  "address": "Karlsruhe, Baden",
+  "city": "Karlsruhe, Baden",
+  "distance_km": 0.8,
+  "first_seen": "2026-12-07",
+  "job_refs": [
+   "10001-1004086019-S"
+  ],
+  "key": "gp-joule",
+  "lat": 49.006995512,
+  "loc_source": "ba",
+  "lon": 8.413987327,
+  "name": "GP Joule GmbH",
+  "reason": "Sektor: Solaranlagen.",
+  "score": 3,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
+ },
+ {
   "address": "Einsteinstraße 4, 71254 Ditzingen",
   "city": "Ditzingen",
   "distance_km": 46.6,
@@ -2465,6 +2487,35 @@
    "Werk/Produktion"
   ],
   "website": "https://www.gramm-technik.de/"
+ },
+ {
+  "description": "Finanzdienstleister mit Sitz in Baden-Baden",
+  "distance_km": 29.7,
+  "first_seen": "2026-12-07",
+  "industry": "Finanzdienstleistung",
+  "job_refs": [
+   "17784-44611010-123-S"
+  ],
+  "key": "grenke",
+  "lat": 48.761944,
+  "loc_source": "wikidata_hq",
+  "lon": 8.240833,
+  "meta_description": "Jedes Unternehmen ist individuell. Die Lösungen von grenke sind es auch. Welche ist die passende für Sie? Entdecken Sie Leasing, Factoring und Banking von grenke.",
+  "meta_title": "grenke – Leasing, Factoring und Banking aus einer Hand",
+  "name": "Grenke AG",
+  "reason": "Methodik: Data Scientist, Data.",
+  "refs": {
+   "wikidata": [
+    "Q1545677"
+   ]
+  },
+  "score": 4,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba",
+   "wikidata"
+  ],
+  "website": "http://www.grenke.de/"
  },
  {
   "distance_km": 44.5,
@@ -2730,7 +2781,6 @@
   "distance_km": 48.1,
   "first_seen": "2026-09-24",
   "job_refs": [
-   "13644-296843-S",
    "13644-315003-S",
    "13644-315007-S",
    "13644-315008-S"
@@ -2742,7 +2792,7 @@
   "meta_description": "Ihr Full-Service-Partner für Data-Science- und Softwarelösungen, von der Konzeption bis zur Operationalisierung: Starten Sie jetzt mit uns durch!",
   "meta_title": "Datenanalyse und GenAI für Unternehmen: HMS Analytical Software",
   "name": "HMS Analytical Software",
-  "reason": "Methodik: Machine Learning, AI, Data Engineer, Data-Science, Datenanalyse, Data, Physiker, Software.",
+  "reason": "Methodik: Machine Learning, AI, Data Engineer, Data-Science, Datenanalyse, Data, Software.",
   "refs": {
    "osm": [
     "node/7278441831"
@@ -2758,6 +2808,27 @@
    "IT"
   ],
   "website": "https://www.analytical-software.de/"
+ },
+ {
+  "address": "Moltkestr. 30, 76133 Karlsruhe, Baden",
+  "city": "Karlsruhe, Baden",
+  "distance_km": 1.3,
+  "first_seen": "2026-12-07",
+  "job_refs": [
+   "10001-1004087485-S",
+   "10001-1004104648-S"
+  ],
+  "key": "hochschule-karlsruhe-technik-wirtschaft",
+  "lat": 49.0149248,
+  "loc_source": "ba",
+  "lon": 8.390045,
+  "name": "Hochschule Karlsruhe Technik und Wirtschaft",
+  "reason": "Methodik: Künstliche Intelligenz, KI.",
+  "score": 5,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
  },
  {
   "distance_km": 42.6,
@@ -3069,26 +3140,6 @@
    "Firma"
   ],
   "website": "https://www.industriebau-schauenberg.de/"
- },
- {
-  "address": "Dieselstraße 21, 71277 Rutesheim",
-  "city": "Rutesheim",
-  "distance_km": 46.0,
-  "first_seen": "2026-10-19",
-  "job_refs": [
-   "10001-1003092819-S"
-  ],
-  "key": "inneo-solutions",
-  "lat": 48.808476134000045,
-  "loc_source": "ba",
-  "lon": 8.954229199000054,
-  "name": "INNEO Solutions GmbH",
-  "reason": "Methodik: AI.",
-  "score": 2,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba"
-  ]
  },
  {
   "address": "Werner-von-Siemens-Straße 2–6, 76646 Bruchsal",
@@ -3429,7 +3480,6 @@
   "first_seen": "2026-09-24",
   "job_refs": [
    "10001-1003543627-S",
-   "10001-1003612530-S",
    "10001-1004064765-S"
   ],
   "key": "ionos",
@@ -3536,6 +3586,26 @@
    "wikidata"
   ],
   "website": "https://k2-systems.com/"
+ },
+ {
+  "address": "Neustadt an der Weinstraße",
+  "city": "Neustadt an der Weinstraße",
+  "distance_km": 40.2,
+  "first_seen": "2026-12-07",
+  "job_refs": [
+   "10001-1004108239-S"
+  ],
+  "key": "kassenaerztliche-vereinigung-rheinland-pfalz",
+  "lat": 49.3384242,
+  "loc_source": "ba",
+  "lon": 8.1830725,
+  "name": "Kassenärztliche Vereinigung Rheinland-Pfalz",
+  "reason": "Methodik: KI; Abzug: Vereinigung.",
+  "score": 0,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
  },
  {
   "distance_km": 4.6,
@@ -3753,7 +3823,6 @@
   "distance_km": 39.9,
   "first_seen": "2026-09-24",
   "job_refs": [
-   "10001-1003523801-S",
    "10001-1003926896-S"
   ],
   "key": "krannich",
@@ -3761,8 +3830,8 @@
   "loc_source": "ba",
   "lon": 8.8387785,
   "name": "Krannich Group GmbH",
-  "reason": "Methodik: Data Science, Data; Sektor: Photovoltaik.",
-  "score": 7,
+  "reason": "Methodik: Data Science, Data.",
+  "score": 4,
   "score_method": "stichwörter",
   "sources": [
    "ba"
@@ -4638,41 +4707,6 @@
   ]
  },
  {
-  "address": "76275 Ettlingen",
-  "city": "Ettlingen",
-  "distance_km": 8.5,
-  "first_seen": "2026-09-24",
-  "job_refs": [
-   "19913-3000711795129201-S",
-   "19913-3056331795129201-S",
-   "19913-3065481795129201-S",
-   "19913-3070401795129201-S",
-   "19913-3070741795129201-S",
-   "19913-3074751795129201-S",
-   "19913-3074991795129201-S",
-   "19913-3079521795042801-S",
-   "19913-3079631795042801-S",
-   "19913-3079741795042801-S",
-   "19913-3080181795042801-S",
-   "19913-3084091795129201-S",
-   "19913-3085001795129201-S",
-   "19913-3085121794870001-S",
-   "19913-3087731795129201-S",
-   "19913-3087851795129201-S"
-  ],
-  "key": "ntt-data-deutschland",
-  "lat": 48.9302958,
-  "loc_source": "ba",
-  "lon": 8.4041385,
-  "name": "NTT DATA Deutschland SE",
-  "reason": "Methodik: AI, LLM, Analytics, DATA.",
-  "score": 5,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba"
-  ]
- },
- {
   "distance_km": 42.4,
   "first_seen": "2026-11-02",
   "key": "oekosystemforschung-anlage-eusserthal-eeres",
@@ -4856,27 +4890,6 @@
    "Energieversorger"
   ],
   "website": "https://www.pfalzwerke-netz.de/"
- },
- {
-  "address": "Alte Kreisstrasse 42, 76149 Karlsruhe, Baden",
-  "city": "Karlsruhe, Baden",
-  "distance_km": 4.3,
-  "first_seen": "2026-11-02",
-  "job_refs": [
-   "14225-2669df214d3745c8-S",
-   "14225-763e7703ab9de217-S"
-  ],
-  "key": "photargo",
-  "lat": 49.0445768,
-  "loc_source": "ba",
-  "lon": 8.3901638,
-  "name": "Photargo GmbH",
-  "reason": "Sektor: Photovoltaik.",
-  "score": 3,
-  "score_method": "stichwörter",
-  "sources": [
-   "ba"
-  ]
  },
  {
   "address": "Albert-Nestler-Straße 8, 76131 Karlsruhe",
@@ -5380,7 +5393,8 @@
    "15986-REF300765L-5c6af0b-S",
    "15986-REF300767N-ed96179-S",
    "15986-REF301912T-febeb07-S",
-   "15986-REF301959J-f477994-S"
+   "15986-REF301959J-f477994-S",
+   "15986-REF302136V-1ab83fa-S"
   ],
   "key": "robert-bosch",
   "lat": 49.018267,
@@ -5530,6 +5544,34 @@
   "sources": [
    "wikidata"
   ]
+ },
+ {
+  "description": "deutsches Unternehmen im Bereich Strahlenschutz und Rückbau von Kernkraftwerken",
+  "distance_km": 49.5,
+  "first_seen": "2026-12-07",
+  "job_refs": [
+   "10001-1004099339-S"
+  ],
+  "key": "safetec",
+  "lat": 49.409358,
+  "loc_source": "wikidata_hq",
+  "lon": 8.694724,
+  "meta_description": "Willkommen bei Safetec dem Marktführer in Sachen Strahlenschutz und kerntechnischer Rückbau. Über 30 Jahre Erfahrung stehen Ihnen zur Seite!",
+  "meta_title": "Die Safetec GmbH aus Heidelberg.",
+  "name": "Safetec",
+  "reason": "Methodik: AI, Informatiker.",
+  "refs": {
+   "wikidata": [
+    "Q132452998"
+   ]
+  },
+  "score": 3,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba",
+   "wikidata"
+  ],
+  "website": "https://www.safetec-strahlenschutz.de/"
  },
  {
   "address": "Hasso-Plattner-Ring 7, 69190 Walldorf, Baden",
@@ -6025,7 +6067,7 @@
   "description": "kommunales Unternehmen der Stadt Baden-Baden",
   "distance_km": 29.7,
   "first_seen": "2026-09-27",
-  "industry": "Gasversorgung; Personenbeförderung im Nahverkehr zu Lande (ohne Taxis); Energie- und Wasserwirtschaft; elektrische Energietechnik; Wasserversorgung",
+  "industry": "Wasserversorgung; elektrische Energietechnik; Gasversorgung; Personenbeförderung im Nahverkehr zu Lande (ohne Taxis); Energie- und Wasserwirtschaft",
   "key": "stadtwerke-baden-baden",
   "lat": 48.766449,
   "loc_source": "nominatim",
@@ -6033,7 +6075,7 @@
   "meta_description": "Die Stadtwerke Baden-Baden sind ein Eigenbetrieb der Stadt Baden-Baden. Unsere Aufgabe ist die Belieferung mit Strom, Erdgas, Wasser und Wärme. Hinzu kommen der Betrieb der Bäder, die Dienstleistungen im Bereich Telekommunikation, der ÖPNV, die MerkurBergbahn und die Parkgaragen.",
   "meta_title": "Startseite - Stadtwerke Baden-Baden",
   "name": "Stadtwerke Baden-Baden",
-  "reason": "Sektor: Stadtwerke, Energie.",
+  "reason": "Sektor: Stadtwerke, Energietechnik.",
   "refs": {
    "wikidata": [
     "Q15638722"
@@ -6644,7 +6686,7 @@
   "distance_km": 28.1,
   "first_seen": "2026-11-23",
   "job_refs": [
-   "15053-k40986.412-S"
+   "15053-k40986.413-S"
   ],
   "key": "theo-bechtold-fensterfabrik-wintergaerten",
   "lat": 49.212232506,
@@ -6663,9 +6705,6 @@
   "city": "Schifferstadt",
   "distance_km": 42.9,
   "first_seen": "2026-09-27",
-  "job_refs": [
-   "13645-287758-S"
-  ],
   "key": "thuega-energienetze",
   "lat": 49.392215,
   "loc_source": "osm",
@@ -6680,7 +6719,6 @@
   "score": 4,
   "score_method": "stichwörter",
   "sources": [
-   "ba",
    "osm"
   ],
   "tags": [
@@ -7250,6 +7288,27 @@
   "lon": 8.541873,
   "name": "Wirsol Aufdach GmbH",
   "reason": "Sektor: Photovoltaikanlagen.",
+  "score": 3,
+  "score_method": "stichwörter",
+  "sources": [
+   "ba"
+  ]
+ },
+ {
+  "address": "76135 Karlsruhe, Baden",
+  "city": "Karlsruhe, Baden",
+  "distance_km": 2.1,
+  "first_seen": "2026-12-07",
+  "job_refs": [
+   "14922-149340-S",
+   "14922-149341-S"
+  ],
+  "key": "witt",
+  "lat": 48.9956682,
+  "loc_source": "ba",
+  "lon": 8.3799595,
+  "name": "Witt-Gruppe",
+  "reason": "Methodik: Data Engineer, Data.",
   "score": 3,
   "score_method": "stichwörter",
   "sources": [
